@@ -141,3 +141,145 @@ a[href="#contenu"]:focus {
         line-height: 1.1;
     }
 }
+/* =========================
+   ESPACEMENTS GÉNÉRAUX
+   ========================= */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--espace-32) var(--espace-24);
+}
+
+main > * + * {
+    margin-top: var(--espace-24);
+}
+
+main section {
+    margin-bottom: var(--espace-48);
+}
+
+main section > * + * {
+    margin-top: var(--espace-16);
+}
+
+main p {
+    line-height: 1.55;
+}
+
+main img {
+    width: 100%;
+    border-radius: var(--rayon-14);
+}
+
+main figure figcaption {
+    margin-top: var(--espace-8);
+}
+
+/* =========================
+   FIL D’ARIANE
+   ========================= */
+
+nav[aria-label="Fil d’Ariane"] ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--espace-8);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: var(--taille-14);
+    color: var(--texte-secondaire);
+}
+
+nav[aria-label="Fil d’Ariane"] li + li::before {
+    content: "/";
+    margin-right: var(--espace-8);
+}
+
+nav[aria-label="Fil d’Ariane"] a {
+    text-decoration: underline;
+}
+
+/* =========================
+   PIED DE PAGE
+   ========================= */
+
+footer {
+    background-color: var(--surface-inversee);
+    color: var(--surface-principale);
+    border-top: var(--bordure-2) solid var(--texte-principal);
+    padding: var(--espace-48) var(--espace-24);
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+}
+
+footer > p:first-child strong {
+    font-family: var(--police-titre);
+    font-size: var(--taille-38);
+    font-weight: 800;
+}
+
+footer address {
+    font-style: normal;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+footer a {
+    color: var(--surface-principale);
+    text-underline-offset: 4px;
+}
+
+footer a:hover {
+    color: var(--accent-secondaire);
+}
+
+footer a:focus-visible {
+    outline-color: var(--accent-secondaire);
+}
+
+footer nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-4);
+}
+
+footer nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 700;
+}
+
+footer > p:last-child {
+    border-top: 1px solid var(--surface-secondaire);
+    padding-top: var(--espace-24);
+    font-size: var(--taille-14);
+}
+
+/* =========================
+   ADAPTATION ORDINATEUR
+   ========================= */
+
+@media (min-width: 769px) {
+
+    main {
+        padding: var(--espace-48);
+    }
+
+    footer {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: var(--espace-48);
+        gap: var(--espace-32);
+    }
+
+    footer > p:last-child {
+        grid-column: 1 / -1;
+    }
+}

@@ -1,0 +1,144 @@
+/* =========================
+   BOUTONS RÉTRO
+   ========================= */
+
+.bouton,
+main section > a,
+main > a,
+main form button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    max-width: 100%;
+    padding: var(--espace-12) var(--espace-20);
+    background-color: var(--accent-principal);
+    color: var(--surface-principale);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-5);
+    box-shadow: var(--ombre-bouton);
+    font-family: var(--police-texte);
+    font-size: var(--taille-16);
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    line-height: 1.2;
+    transition: transform 150ms, box-shadow 150ms;
+}
+
+/* Survol */
+
+.bouton:hover,
+main section > a:hover,
+main > a:hover,
+main form button:not(:disabled):hover {
+    background-color: var(--surface-inversee);
+    color: var(--surface-principale);
+}
+
+/* Effet d’enfoncement */
+
+.bouton:active,
+main section > a:active,
+main > a:active,
+main form button:not(:disabled):active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
+
+/* Bouton désactivé */
+
+main form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================
+   CARTES DES COURS
+   ========================= */
+
+main article,
+main > ul > li {
+    background-color: var(--surface-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+    overflow: hidden;
+    padding-bottom: var(--espace-16);
+    margin-bottom: var(--espace-24);
+}
+
+main article img,
+main > ul > li img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 0;
+    border-bottom: var(--bordure-2) solid var(--texte-principal);
+}
+
+main article h3,
+main > ul > li h2 {
+    font-size: var(--taille-28);
+    padding: var(--espace-16);
+}
+
+main article p,
+main > ul > li p {
+    padding: var(--espace-4) var(--espace-16);
+}
+
+main article a:hover,
+main > ul > li a:hover {
+    color: var(--accent-principal);
+}
+
+main > ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* =========================
+   CITATIONS
+   ========================= */
+
+main figure:has(blockquote) {
+    background-color: var(--surface-inversee);
+    color: var(--surface-principale);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+    padding: var(--espace-24);
+}
+
+main blockquote {
+    margin: 0;
+    font-size: var(--taille-21);
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+main figure:has(blockquote) figcaption {
+    color: var(--surface-principale);
+    margin-top: var(--espace-16);
+}
+
+/* =========================
+   ACCESSIBILITÉ
+   ========================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .bouton,
+    main section > a,
+    main > a,
+    main form button {
+        transition: none;
+    }
+
+    .bouton:active,
+    main section > a:active,
+    main > a:active,
+    main form button:not(:disabled):active {
+        transform: none;
+    }
+}

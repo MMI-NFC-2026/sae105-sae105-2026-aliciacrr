@@ -1,0 +1,183 @@
+/* =========================
+   ACCROCHE
+   ========================= */
+
+.page-accueil main > section:first-child > p:first-child {
+    display: inline-block;
+    background-color: var(--accent-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-999);
+    padding: var(--espace-6) var(--espace-12);
+    font-size: var(--taille-14);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.page-accueil h1 {
+    font-size: var(--taille-50);
+}
+
+.page-accueil main > section:first-child > p:nth-of-type(2) {
+    font-size: var(--taille-21);
+    line-height: 1.45;
+    color: var(--texte-secondaire);
+}
+
+.page-accueil main > section:first-child > img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: var(--bordure-2) solid var(--texte-principal);
+    box-shadow: var(--ombre-carte);
+    margin-top: var(--espace-24);
+}
+
+/* =========================
+   COURS DE LA SAISON
+   ========================= */
+
+.page-accueil main > section:nth-of-type(2) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espace-24);
+}
+
+.page-accueil main > section:nth-of-type(2) > * {
+    margin: 0;
+}
+
+.page-accueil main > section:nth-of-type(2) > a {
+    justify-self: start;
+}
+
+/* =========================
+   PREMIÈRE SÉANCE
+   ========================= */
+
+.page-accueil main > section:nth-of-type(3) ol {
+    list-style: none;
+    counter-reset: etapes;
+    padding: 0;
+    display: grid;
+    gap: var(--espace-24);
+}
+
+.page-accueil main > section:nth-of-type(3) li {
+    counter-increment: etapes;
+    border-bottom: var(--bordure-2) solid var(--texte-principal);
+    padding-bottom: var(--espace-24);
+}
+
+.page-accueil main > section:nth-of-type(3) li::before {
+    content: counter(etapes, decimal-leading-zero);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background-color: var(--accent-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-999);
+    font-family: var(--police-titre);
+    font-weight: 800;
+    margin-bottom: var(--espace-12);
+}
+
+.page-accueil main > section:nth-of-type(3) li strong {
+    display: block;
+    font-size: var(--taille-21);
+    margin-bottom: var(--espace-8);
+}
+
+/* =========================
+   ADHÉSION
+   ========================= */
+
+.page-accueil main > section:last-child {
+    background-color: var(--surface-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+    padding: var(--espace-24);
+}
+
+/* =========================
+   VERSION ORDINATEUR
+   ========================= */
+
+@media (min-width: 900px) {
+
+    .page-accueil main > section:first-child > img {
+        aspect-ratio: 16 / 9;
+    }
+
+    .page-accueil main > section:nth-of-type(2) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .page-accueil main > section:nth-of-type(2) > h2,
+    .page-accueil main > section:nth-of-type(2) > p,
+    .page-accueil main > section:nth-of-type(2) > a {
+        grid-column: 1 / -1;
+    }
+
+    .page-accueil main > section:nth-of-type(3) ol {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+/* Ajustement des cartes */
+
+.page-accueil article {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.page-accueil article img {
+    aspect-ratio: 16 / 9;
+}
+
+.page-accueil article h3 {
+    font-size: var(--taille-21);
+    padding-bottom: var(--espace-8);
+}
+
+/* Badges de niveau */
+
+.page-accueil article p:first-of-type {
+    display: table;
+    background-color: var(--accent-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-999);
+    font-size: var(--taille-14);
+    font-weight: 700;
+    padding: var(--espace-4) var(--espace-12);
+    margin: 0 var(--espace-16) var(--espace-8);
+}
+
+/* Ajustement des espacements */
+
+.page-accueil main > section:last-child {
+    margin-bottom: 0;
+}
+
+.page-accueil main > section:nth-of-type(3) li:last-child {
+    border-bottom: none;
+}
+
+/* Ajustement sur petit écran */
+
+@media (max-width: 480px) {
+
+    .page-accueil main {
+        padding-left: var(--espace-16);
+        padding-right: var(--espace-16);
+    }
+
+    .page-accueil main > section:last-child {
+        padding: var(--espace-16);
+    }
+
+    .page-accueil h2 {
+        font-size: var(--taille-28);
+    }
+}
