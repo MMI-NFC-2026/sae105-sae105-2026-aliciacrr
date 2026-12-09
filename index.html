@@ -5,13 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dévers — Salle d’escalade associative</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/menu.js" defer></script>
 </head>
 <body>
   <a href="#contenu">Aller au contenu</a>
 
   <header>
     <a href="index.html" aria-current="page">Dévers</a>
-    <nav aria-label="Navigation principale">
+
+    <button class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navigation"
+            aria-label="Ouvrir le menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="navigation" aria-label="Navigation principale">
       <ul>
         <li><a href="cours.html">Les cours</a></li>
         <li><a href="l-association.html">L’association</a></li>
@@ -25,7 +37,7 @@
     <section>
       <p>Escalade associative</p>
       <h1>Des prises, des copains, et le sol jamais très loin.</h1>
-      <p>Une salle de bloc de 600 m² gérée par ses grimpeurs : 250 blocs renouvelés chaque mois, des cours pour tous les âges et un tarif qui ne vous fera pas tomber.</p>
+      <p>Une salle de bloc de 600 m² gérée par ses grimpeurs : 250 blocs renouvelés chaque mois, des cours pour tous les âges et un tarif qui ne vous fera pas tomber.</p>
       <a href="cours.html">Voir les cours</a>
       <img src="medias/accroche.webp"
            alt="Une grimpeuse de dos sur un mur de bloc coloré.">
@@ -74,7 +86,7 @@
         </li>
         <li>
           <strong>Vous apprenez à tomber</strong>
-          <p>C’est le premier geste : se réceptionner sur le tapis sans se faire mal.</p>
+          <p>C’est le premier geste : se réceptionner sur le tapis sans se faire mal.</p>
         </li>
         <li>
           <strong>Vous grimpez</strong>
@@ -85,14 +97,14 @@
 
     <figure>
       <blockquote>
-        <p>« J’avais le vertige en haut d’un escabeau. Aujourd’hui, je passe mes jeudis soir la tête en bas sous le dévers. »</p>
+        <p>« J’avais le vertige en haut d’un escabeau. Aujourd’hui, je passe mes jeudis soir la tête en bas sous le dévers. »</p>
       </blockquote>
       <figcaption>Karine, adhérente depuis 2025</figcaption>
     </figure>
 
     <section>
-      <h2>Adhérer : 180 € l’année</h2>
-      <p>L’adhésion donne un accès libre à la salle tous les jours, la location de chaussons à moitié prix et des réductions sur les cours. Tarif réduit à 120 € pour les moins de 18 ans et les étudiants.</p>
+      <h2>Adhérer : 180 € l’année</h2>
+      <p>L’adhésion donne un accès libre à la salle tous les jours, la location de chaussons à moitié prix et des réductions sur les cours. Tarif réduit à 120 € pour les moins de 18 ans et les étudiants.</p>
       <a href="contact.html">Réserver une séance d’essai</a>
     </section>
   </main>
@@ -101,8 +113,8 @@
     <p><strong>Dévers</strong><br>Salle d’escalade associative</p>
     <address>
       18 rue de la Halle, 25200 Grand-Charmont<br>
-      Courriel : <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a><br>
-      Téléphone : <a href="tel:+33353010077">03 53 01 00 77</a>
+      Courriel : <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a><br>
+      Téléphone : <a href="tel:+33353010077">03 53 01 00 77</a>
     </address>
     <p>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</p>
 
