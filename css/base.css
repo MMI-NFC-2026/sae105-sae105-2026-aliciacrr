@@ -1,0 +1,123 @@
+/* Importation des polices */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@600;800&family=Work+Sans:wght@400;600;700&display=swap');
+
+/* Réglages généraux */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--surface-principale);
+    color: var(--texte-principal);
+    font-family: var(--police-texte);
+    font-size: var(--taille-16);
+    line-height: 1.55;
+}
+
+/* Titres */
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--police-titre);
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+h1 {
+    font-size: var(--taille-50);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: var(--taille-38);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}
+
+h3 {
+    font-size: var(--taille-28);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h4 {
+    font-size: var(--taille-21);
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+/* Paragraphes */
+p {
+    margin: 0;
+}
+
+.introduction {
+    font-size: var(--taille-21);
+    line-height: 1.45;
+    color: var(--texte-secondaire);
+}
+
+small {
+    font-size: var(--taille-14);
+}
+
+/* Liens */
+a {
+    color: inherit;
+    text-underline-offset: 4px;
+}
+
+/* Images et vidéos */
+img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    font-size: var(--taille-14);
+    color: var(--texte-secondaire);
+}
+
+/* Formulaires */
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button,
+input,
+select {
+    min-height: 44px;
+}
+
+/* Accessibilité au clavier */
+:focus-visible {
+    outline: 3px solid var(--accent-principal);
+    outline-offset: 4px;
+}
+
+/* Adaptation aux petits écrans */
+@media (max-width: 480px) {
+    h1 {
+        font-size: var(--taille-38);
+    }
+}
