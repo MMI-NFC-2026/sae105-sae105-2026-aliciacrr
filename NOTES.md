@@ -3,38 +3,26 @@
 Pour chaque section, note au fil de la semaine tes choix et tes difficultés : ce que tu as essayé, ce qui n’a pas marché, ce que tu as retenu. Quelques lignes suffisent, mais aucune section ne reste vide.
 
 ## La maquette
+J’ai réalisé mes maquettes sur Figma en respectant la charte Rétro. J’ai créé mes composants et mes 29 variables. J’ai également apporté quelques corrections suite aux remarques du professeur.
 
 ## Le HTML
+J’ai créé les huit pages du site à partir des contenus fournis dans le kit. J’ai ajouté les images, les textes alternatifs et les liens pour pouvoir naviguer entre les pages.
 
 ## Le CSS
-- Création d’un fichier variables.css reprenant les 29 variables de ma charte graphique Figma.
-- Utilisation des polices Rubik et Work Sans.
-- Organisation du CSS en plusieurs fichiers : variables.css, base.css, layout.css, components.css et accueil.css.
-- Mise en forme de la navigation, du pied de page et de la page d’accueil.
-- Adaptation de la mise en page aux différentes tailles d’écran.
+j’ai organisé mon CSS en plusieurs fichiers et repris les couleurs, les polices Rubik et Work Sans ainsi que les espacements de ma maquette. Au début, mon CSS ne s’affichait pas à cause d’une erreur dans le nom des fichiers. J’ai ensuite mis en forme l’accueil en le comparant à ma maquette Figma.
 
 ## Le défi de ma charte
-- Ma charte Rétro utilise des bordures noires et des ombres décalées sans flou.
-- Utilisation de box-shadow pour les boutons et les cartes.
-- Utilisation de transform et de :active pour créer un effet d’enfoncement des boutons.
-- Prise en compte de prefers-reduced-motion pour limiter les animations.
+Pour le style Rétro, j’ai utilisé des bordures noires et des ombres sans flou avec box-shadow. J’ai également utilisé transform et :active pour donner un effet d’enfoncement aux boutons.
 
 ## L’accessibilité
-- Ajout d’un lien d’évitement vers le contenu principal.
-- Mise en place d’un indicateur de focus visible.
-- Utilisation de aria-expanded et aria-controls pour le menu hamburger.
-- Fermeture du menu avec la touche Échap.
-- Conservation de la navigation lorsque JavaScript est désactivé.
-- Vérification complète des contrastes et des dimensions interactives à poursuivre.
+J’ai ajouté un lien d’évitement, un focus visible et un menu accessible au clavier. J’ai aussi utilisé prefers-reduced-motion pour limiter les animations. Il me reste à vérifier les contrastes et les dimensions des éléments interactifs.
 
 ## Le poids des pages
-J'ai converti les 11 photographies JPEG en WebP avec Squoosh afin de réduire le poids des pages. J'ai choisi une largeur maximale de 1200 px pour la photo d'accroche et de 800 px pour les autres photos, avec une qualité de compression de 75. J'ai ensuite modifié les chemins des images dans mes fichiers HTML.
+J’ai converti les 11 photographies JPEG en WebP avec Squoosh pour réduire leur poids. J’ai choisi une largeur maximale de 1200 px pour la photo d’accroche et de 800 px pour les autres, avec une qualité de compression de 75.
 
 ## Le JavaScript
-- Création du fichier js/menu.js.
-- Gestion de l’ouverture et de la fermeture du menu hamburger.
-- Mise à jour dynamique des attributs d’accessibilité du bouton.
-- Menu testé dans le navigateur.
-- Le carrousel reste à réaliser.
+J’ai créé un fichier menu.js pour gérer l’ouverture et la fermeture du menu hamburger. Au début, je ne voyais pas le bouton car ma fenêtre était trop grande. J’ai ensuite testé le menu en réduisant la taille de mon navigateur. Le carrousel reste à réaliser.
+
+
 
 ## L’IA

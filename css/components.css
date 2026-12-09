@@ -142,3 +142,30 @@ main figure:has(blockquote) figcaption {
         transform: none;
     }
 }
+/* Forme des boutons conforme à Figma */
+
+.bouton,
+main section > a,
+main > a,
+main form button {
+    border-radius: var(--rayon-999);
+    min-height: 52px;
+    padding: var(--espace-12) var(--espace-24);
+}
+/* Flèches des boutons */
+
+main section > a,
+main > a {
+    gap: var(--espace-8);
+}
+
+main section > a::after,
+main > a::after {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    background-color: currentColor;
+    mask: url("../medias/arrow-right.svg") center / contain no-repeat;
+}

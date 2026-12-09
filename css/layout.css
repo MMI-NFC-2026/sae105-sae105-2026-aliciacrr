@@ -283,3 +283,22 @@ footer > p:last-child {
         grid-column: 1 / -1;
     }
 }
+/* Ajustements selon la maquette Figma */
+
+@media (max-width: 768px) {
+    header {
+        min-height: 64px;
+        padding: var(--espace-8) var(--espace-12)
+                 var(--espace-8) var(--espace-24);
+    }
+
+    .menu-toggle {
+        width: 48px;
+        height: 48px;
+    }
+
+    main {
+        padding-left: var(--espace-24);
+        padding-right: var(--espace-24);
+    }
+}
