@@ -44,7 +44,35 @@
     <h1>L’association</h1>
     <p>Dévers est une association de grimpeurs créée en 2015 : 450 adhérents, une salle de bloc ouverte sept jours sur sept, et des bénévoles qui ouvrent eux-mêmes les blocs.</p>
 
-    <!-- Insérer ici la vidéo « Une séance de bloc » avec commandes et sous-titres français. -->
+    <!-- Vidéo de présentation -->
+
+    <figure class="video-presentation">
+      <video controls
+             preload="metadata"
+             playsinline
+             width="1280"
+             height="720"
+             aria-labelledby="titre-video">
+
+        <source src="medias/seance-de-bloc.mp4"
+                type="video/mp4">
+
+        <track kind="captions"
+               src="medias/seance-de-bloc.vtt"
+               srclang="fr"
+               label="Français"
+               default>
+
+        Votre navigateur ne permet pas de lire cette vidéo.
+        <a href="medias/seance-de-bloc.mp4">
+          Télécharger la vidéo
+        </a>
+      </video>
+
+      <figcaption id="titre-video">
+        Une séance de bloc — 1 min 10, sous-titrée.
+      </figcaption>
+    </figure>
 
     <section>
       <h2>Notre histoire</h2>

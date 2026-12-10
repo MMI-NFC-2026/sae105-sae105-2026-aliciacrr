@@ -1,31 +1,94 @@
 # Notes de projet
 
-Pour chaque section, note au fil de la semaine tes choix et tes difficultés : ce que tu as essayé, ce qui n’a pas marché, ce que tu as retenu. Quelques lignes suffisent, mais aucune section ne reste vide.
+Pour chaque section, note au fil de la semaine tes choix et tes difficultés : ce que tu as essayé, ce qui n’a pas marché, ce que tu as retenu. Quelques lignes suffisent, mais aucune section ne reste vide.
 
 ## La maquette
-J’ai réalisé mes maquettes sur Figma en respectant la charte Rétro. J’ai créé mes composants et mes 29 variables. J’ai également apporté quelques corrections suite aux remarques du professeur.
+
+J’ai réalisé mes maquettes sur Figma en respectant la charte Rétro. J’ai créé mes composants et mes 29 variables pour les couleurs, les espacements, les tailles de texte et les arrondis.
+
+Suite aux remarques du professeur, j’ai corrigé le titre de la page L’association, complété les variables et travaillé sur les composants.
+
+J’ai également ajouté les nouveaux champs du formulaire demandés par le client et intégré les quatre logos des partenaires.
+
+J’ai rencontré des difficultés pour importer les logos dans les cartes Figma. Avec l’aide de ChatGPT, j’ai réussi à les placer dans les bons rectangles en conservant leurs proportions.
 
 ## Le HTML
+
 J’ai créé les huit pages du site à partir des contenus fournis dans le kit. J’ai ajouté les images, les textes alternatifs et les liens pour pouvoir naviguer entre les pages.
 
+J’ai utilisé des balises adaptées aux différents contenus : header, main, nav, section, article, figure et footer.
+
+J’ai intégré une vidéo sur la page L’association avec les balises video, source et track pour les sous-titres.
+
+J’ai également ajouté les crédits des photographies, des logos et de la vidéo dans les mentions légales.
+
 ## Le CSS
-j’ai organisé mon CSS en plusieurs fichiers et repris les couleurs, les polices Rubik et Work Sans ainsi que les espacements de ma maquette. Au début, mon CSS ne s’affichait pas à cause d’une erreur dans le nom des fichiers. J’ai ensuite mis en forme l’accueil en le comparant à ma maquette Figma.
+
+J’ai organisé mon CSS en plusieurs fichiers et repris les couleurs, les polices Rubik et Work Sans ainsi que les espacements de ma maquette.
+
+Au début, mon CSS ne s’affichait pas à cause d’une erreur dans le nom des fichiers. J’ai ensuite mis en forme l’accueil en le comparant à ma maquette Figma.
+
+J’ai utilisé Flexbox et CSS Grid pour organiser les cartes, les formulaires et les différentes sections.
+
+J’ai créé un fichier CSS commun pour les deux fiches de cours afin d’éviter de répéter les mêmes règles.
+
+J’ai utilisé des media queries pour adapter le site aux différentes tailles d’écran.
 
 ## Le défi de ma charte
-Pour le style Rétro, j’ai utilisé des bordures noires et des ombres sans flou avec box-shadow. J’ai également utilisé transform et :active pour donner un effet d’enfoncement aux boutons.
+
+Pour le style Rétro, j’ai utilisé des bordures noires et des ombres sans flou avec box-shadow.
+
+J’ai également utilisé transform et :active pour donner un effet d’enfoncement aux boutons.
+
+Les cartes, les boutons et les encadrés reprennent les mêmes principes graphiques pour garder une cohérence sur l’ensemble du site.
+
+J’ai pris en compte prefers-reduced-motion pour limiter les animations lorsque l’utilisateur le souhaite.
 
 ## L’accessibilité
-J’ai ajouté un lien d’évitement, un focus visible et un menu accessible au clavier. J’ai aussi utilisé prefers-reduced-motion pour limiter les animations. Il me reste à vérifier les contrastes et les dimensions des éléments interactifs.
+
+J’ai ajouté un lien d’évitement, un focus visible et un menu accessible au clavier.
+
+J’ai ajouté des textes alternatifs aux photographies et des labels aux champs du formulaire.
+
+Le carrousel dispose de boutons précédent et suivant, d’un compteur et d’une navigation avec les flèches du clavier.
+
+La vidéo possède des commandes de lecture et des sous-titres français. Elle ne se lance pas automatiquement.
+
+Il me reste à vérifier les contrastes, les dimensions des éléments interactifs et la navigation complète au clavier.
 
 ## Le poids des pages
-J’ai converti les 11 photographies JPEG en WebP avec Squoosh pour réduire leur poids. J’ai choisi une largeur maximale de 1200 px pour la photo d’accroche et de 800 px pour les autres, avec une qualité de compression de 75.
+
+J’ai converti les 11 photographies JPEG en WebP avec Squoosh pour réduire leur poids.
+
+J’ai choisi une largeur maximale de 1200 px pour la photo d’accroche et de 800 px pour les autres, avec une qualité de compression de 75.
+
+J’ai également réduit la taille des quatre logos des partenaires et utilisé le format WebP.
+
+La vidéo a été compressée en 720p au format MP4 pour obtenir un fichier d’environ 15,2 Mo.
+
+J’ai utilisé preload="metadata" pour éviter de demander le chargement complet de la vidéo dès l’ouverture de la page.
+
+Il me reste à mesurer le poids final des pages.
 
 ## Le JavaScript
-J’ai créé un fichier menu.js pour gérer l’ouverture et la fermeture du menu hamburger. Au début, je ne voyais pas le bouton car ma fenêtre était trop grande. J’ai ensuite testé le menu en réduisant la taille de mon navigateur. Le carrousel reste à réaliser.
+
+J’ai créé un fichier menu.js pour gérer l’ouverture et la fermeture du menu hamburger.
+
+Au début, je ne voyais pas le bouton car ma fenêtre était trop grande. J’ai ensuite testé le menu en réduisant la taille de mon navigateur.
+
+J’ai également intégré un carrousel dans un fichier carrousel.js pour présenter les cours sur la page d’accueil.
+
+Les boutons précédent et suivant permettent de faire défiler les cartes. Le compteur indique la position dans le carrousel.
+
+Le code prend en compte la taille de l’écran, la navigation au clavier et la préférence de réduction des animations.
 
 ## La demande du client
 
-Suite à la demande de Sarah Lopez, j’ai ajouté trois champs facultatifs au formulaire de contact : l’âge, le jour souhaité et l’expérience en escalade. J’ai également ajouté les informations sur la séance d’essai et corrigé son tarif sur le site et dans la maquette Figma.
+Suite à la demande de Sarah Lopez, j’ai ajouté trois champs facultatifs au formulaire de contact : l’âge, le jour souhaité et l’expérience en escalade.
+
+J’ai également ajouté les informations sur la séance d’essai et corrigé son tarif sur le site et dans la maquette Figma.
+
+La séance d’essai coûte désormais 10 €, déduits de l’adhésion en cas d’inscription.
 
 ## Logos des partenaires
 
@@ -34,9 +97,31 @@ Suite à la demande de Sarah Lopez, j’ai ajouté trois champs facultatifs au f
 - Cabinet de kinésithérapie du Parc
 - Ensemble Sport Adapté
 
-Logos générés avec ChatGPT le 10 décembre 2026 pour les partenaires fictifs du projet pédagogique Dévers.
-Images converties au format WebP.
+Les quatre logos ont été générés avec ChatGPT le 10 décembre 2026 pour les partenaires fictifs du projet pédagogique Dévers.
+
+Les images ont été optimisées avec Squoosh, converties au format WebP et intégrées dans le site et dans la maquette Figma.
+
+## La vidéo
+
+J’ai téléchargé trois vidéos d’escalade sur Pexels.
+
+J’ai demandé à ChatGPT de réaliser le montage des trois vidéos pour obtenir une durée de 1 minute 10, comme demandé dans le contenu du kit.
+
+Le montage a été exporté au format MP4, en 720p et à 25 images par seconde.
+
+Comme les vidéos ne contiennent pas de dialogue, ChatGPT a créé des sous-titres descriptifs en français dans un fichier WebVTT.
+
+J’ai intégré la vidéo et les sous-titres dans la page L’association, puis vérifié leur affichage dans mon navigateur.
+
+Les crédits de la vidéo sont indiqués dans CREDITS.md et dans les mentions légales.
 
 ## L’IA
 
-J’ai utilisé ChatGPT pour générer les quatre logos des partenaires fictifs. Les images ont été converties en WebP puis intégrées sur la page de l’association.
+J’ai utilisé ChatGPT pour m’accompagner pendant les différentes étapes de réalisation du site.
+
+L’IA m’a notamment aidée à :
+
+- Comprendre les erreurs d’affichage rencontrées.
+- Générer les quatre logos des partenaires fictifs.
+- Réaliser le montage, la compression et les sous-titres de la vidéo.
+

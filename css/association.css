@@ -1,4 +1,6 @@
-/* Présentation de l'association */
+/* =========================
+   PRÉSENTATION
+   ========================= */
 
 .page-association main {
     max-width: 1000px;
@@ -15,8 +17,6 @@
     color: var(--texte-secondaire);
 }
 
-/* Notre histoire */
-
 .page-association section {
     margin-bottom: var(--espace-48);
 }
@@ -25,7 +25,38 @@
     line-height: 1.55;
 }
 
-/* Témoignage */
+/* =========================
+   VIDÉO
+   ========================= */
+
+.video-presentation {
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: var(--espace-48);
+    min-width: 0;
+}
+
+.page-association video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background-color: var(--texte-principal);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+}
+
+.page-association .video-presentation figcaption {
+    margin-top: var(--espace-16);
+    font-size: var(--taille-14);
+    font-weight: 400;
+    color: var(--texte-secondaire);
+}
+
+/* =========================
+   CITATION
+   ========================= */
 
 .page-association main figure:has(blockquote) {
     margin-left: 0;
@@ -55,7 +86,9 @@
     font-weight: 700;
 }
 
-/* Présentation de l'équipe */
+/* =========================
+   ÉQUIPE
+   ========================= */
 
 .liste-equipe {
     list-style: none;
@@ -86,7 +119,9 @@
     color: var(--texte-secondaire);
 }
 
-/* Partenaires */
+/* =========================
+   PARTENAIRES
+   ========================= */
 
 .liste-partenaires {
     display: grid;
@@ -126,18 +161,9 @@
     overflow-wrap: break-word;
 }
 
-/* Vidéo */
-
-.page-association video {
-    display: block;
-    width: 100%;
-    height: auto;
-    border: var(--bordure-2) solid var(--texte-principal);
-    border-radius: var(--rayon-14);
-    box-shadow: var(--ombre-carte);
-}
-
-/* Responsive tablette et ordinateur */
+/* =========================
+   VERSION ORDINATEUR
+   ========================= */
 
 @media (min-width: 768px) {
 
