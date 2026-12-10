@@ -43,6 +43,13 @@
     font-size: var(--taille-16);
 }
 
+.page-contact select {
+    height: 48px;
+    min-height: 48px;
+    padding: 0 var(--espace-12);
+    appearance: auto;
+}
+
 .page-contact textarea {
     min-height: 132px;
     resize: vertical;
@@ -72,6 +79,7 @@
 
 .page-contact .consentement label {
     font-weight: 400;
+    min-height: 44px;
 }
 
 /* Bouton d'envoi */
@@ -87,11 +95,52 @@
     line-height: 1.45;
     color: var(--texte-secondaire);
 }
-/* Harmonisation des listes déroulantes */
 
-.page-contact select {
-    height: 48px;
-    min-height: 48px;
-    padding: 0 var(--espace-12);
-    appearance: auto;
+/* Nous trouver */
+
+.nous-trouver {
+    margin-top: var(--espace-48);
+}
+
+.nous-trouver address {
+    font-style: normal;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+/* Plan d'accès */
+
+.plan-acces {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--espace-12);
+    padding: var(--espace-24);
+    background-color: var(--surface-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+    text-align: center;
+}
+
+.plan-acces svg {
+    color: var(--accent-principal);
+}
+
+.plan-acces h3 {
+    font-size: var(--taille-21);
+    margin: 0;
+}
+
+.plan-acces p {
+    margin: 0;
+}
+
+.plan-acces .bouton {
+    max-width: 100%;
+}
+
+.plan-acces small {
+    font-size: var(--taille-14);
+    color: var(--texte-secondaire);
 }

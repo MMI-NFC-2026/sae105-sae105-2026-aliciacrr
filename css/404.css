@@ -1,0 +1,66 @@
+/* Page introuvable */
+
+.page-erreur main {
+    max-width: 800px;
+    padding-top: var(--espace-48);
+    padding-bottom: var(--espace-48);
+}
+
+.erreur-contenu {
+    padding: var(--espace-24);
+    background-color: var(--surface-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+    text-align: center;
+}
+
+.erreur-contenu h1 {
+    font-size: var(--taille-38);
+    line-height: 1.1;
+}
+
+.code-erreur {
+    display: block;
+    font-family: var(--police-titre);
+    font-size: clamp(5rem, 18vw, 8rem);
+    font-weight: 800;
+    color: var(--accent-principal);
+    margin-bottom: var(--espace-16);
+}
+
+.erreur-contenu > p {
+    font-size: var(--taille-21);
+    color: var(--texte-secondaire);
+}
+
+.erreur-contenu > a {
+    margin-top: var(--espace-24);
+    max-width: 100%;
+}
+
+.navigation-erreur {
+    margin-top: var(--espace-24);
+}
+
+.navigation-erreur ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+    padding: 0;
+    list-style: none;
+}
+
+.navigation-erreur a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    font-weight: 600;
+}
+
+@media (min-width: 768px) {
+    .erreur-contenu {
+        padding: var(--espace-48);
+    }
+}

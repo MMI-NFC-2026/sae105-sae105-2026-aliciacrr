@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="/css/style.css">
   <script src="/js/menu.js" defer></script>
 </head>
-<body>
+<body class="page-erreur">
   <a href="#contenu">Aller au contenu</a>
 
   <header>
@@ -34,9 +34,25 @@
   </header>
 
   <main id="contenu">
-    <h1>404 — Page introuvable</h1>
-    <p>La page que vous cherchez est introuvable.</p>
-    <a href="/index.html">Retour à l’accueil</a>
+    <section class="erreur-contenu">
+
+      <h1>
+        <span class="code-erreur">404</span>
+        Page introuvable
+      </h1>
+
+      <p>La page que vous cherchez est introuvable.</p>
+
+      <a href="/index.html">Retour à l’accueil</a>
+
+      <nav class="navigation-erreur" aria-label="Pages utiles">
+        <ul>
+          <li><a href="/cours.html">Découvrir les cours</a></li>
+          <li><a href="/l-association.html">Découvrir l’association</a></li>
+          <li><a href="/contact.html">Nous contacter</a></li>
+        </ul>
+      </nav>
+    </section>
   </main>
 
   <footer>
