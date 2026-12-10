@@ -6,6 +6,7 @@
   <title>Page introuvable — Dévers</title>
   <link rel="stylesheet" href="/css/style.css">
   <script src="/js/menu.js" defer></script>
+  <script src="/js/recherche.js" defer></script>
 </head>
 <body class="page-erreur">
   <a href="#contenu">Aller au contenu</a>
@@ -42,6 +43,39 @@
       </h1>
 
       <p>La page que vous cherchez est introuvable.</p>
+
+      <!-- Recherche sur le site -->
+
+      <form class="recherche-site"
+            role="search"
+            aria-label="Recherche sur le site"
+            hidden>
+
+        <label for="recherche">
+          Rechercher sur le site
+        </label>
+
+        <input type="search"
+               id="recherche"
+               name="recherche"
+               placeholder="Ex. cours, contact…"
+               autocomplete="off"
+               aria-controls="resultats-recherche">
+
+        <button type="submit">
+          Rechercher
+        </button>
+      </form>
+
+      <div class="resultats-recherche"
+           id="resultats-recherche"
+           hidden>
+
+        <p id="statut-recherche"
+           role="status"></p>
+
+        <ul id="liste-resultats"></ul>
+      </div>
 
       <a href="/index.html">Retour à l’accueil</a>
 
