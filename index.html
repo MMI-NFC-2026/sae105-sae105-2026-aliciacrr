@@ -6,6 +6,7 @@
   <title>Dévers — Salle d’escalade associative</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/menu.js" defer></script>
+  <script src="js/carrousel.js" defer></script>
 </head>
 <body class="page-accueil">
   <a href="#contenu">Aller au contenu</a>
@@ -43,36 +44,75 @@
            alt="Une grimpeuse de dos sur un mur de bloc coloré.">
     </section>
 
-    <section>
-      <h2>Les cours de la saison</h2>
+    <section class="section-cours" aria-labelledby="titre-cours">
+      <h2 id="titre-cours">Les cours de la saison</h2>
+
       <p>De septembre à juin, hors vacances scolaires. La séance d’essai coûte 10 €, déduits de l’adhésion en cas d’inscription.</p>
 
-      <article>
-        <img src="medias/item-1-petits-grimpeurs.webp"
-             alt="Une enfant grimpe sur un mur aux prises colorées.">
-        <h3><a href="petits-grimpeurs.html">Petits grimpeurs</a></h3>
-        <p>Découverte</p>
-        <p>Mercredi · 14 h – 15 h 30</p>
-        <p>6 à 11 ans</p>
-      </article>
+      <div class="carrousel-commandes" hidden>
+        <button class="carrousel-precedent"
+                type="button"
+                aria-label="Cours précédent"
+                aria-controls="carrousel-cours">
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5"/>
+            <path d="m12 19-7-7 7-7"/>
+          </svg>
+        </button>
 
-      <article>
-        <img src="medias/item-3-premiers-pas-adultes.webp"
-             alt="Une grimpeuse évolue sous un mur en dévers devant des spectateurs.">
-        <h3>Premiers pas adultes</h3>
-        <p>Découverte</p>
-        <p>Mardi · 19 h – 20 h 30</p>
-        <p>Adultes débutants</p>
-      </article>
+        <span class="carrousel-compteur" aria-live="polite">
+          1 / 3
+        </span>
 
-      <article>
-        <img src="medias/item-4-technique-et-lecture-de-bloc.webp"
-             alt="Un grimpeur tend le bras vers une prise au-dessus d’un grand volume jaune.">
-        <h3><a href="technique-lecture-bloc.html">Technique et lecture de bloc</a></h3>
-        <p>Progression</p>
-        <p>Jeudi · 19 h – 21 h</p>
-        <p>Adultes</p>
-      </article>
+        <button class="carrousel-suivant"
+                type="button"
+                aria-label="Cours suivant"
+                aria-controls="carrousel-cours">
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"/>
+            <path d="m12 5 7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="carrousel" id="carrousel-cours"
+           role="region" aria-label="Sélection de cours"
+           tabindex="0">
+
+        <article>
+          <img src="medias/item-1-petits-grimpeurs.webp"
+               alt="Une enfant grimpe sur un mur aux prises colorées.">
+          <h3><a href="petits-grimpeurs.html">Petits grimpeurs</a></h3>
+          <p>Découverte</p>
+          <p>Mercredi · 14 h – 15 h 30</p>
+          <p>6 à 11 ans</p>
+        </article>
+
+        <article>
+          <img src="medias/item-3-premiers-pas-adultes.webp"
+               alt="Une grimpeuse évolue sous un mur en dévers devant des spectateurs.">
+          <h3>Premiers pas adultes</h3>
+          <p>Découverte</p>
+          <p>Mardi · 19 h – 20 h 30</p>
+          <p>Adultes débutants</p>
+        </article>
+
+        <article>
+          <img src="medias/item-4-technique-et-lecture-de-bloc.webp"
+               alt="Un grimpeur tend le bras vers une prise au-dessus d’un grand volume jaune.">
+          <h3><a href="technique-lecture-bloc.html">Technique et lecture de bloc</a></h3>
+          <p>Progression</p>
+          <p>Jeudi · 19 h – 21 h</p>
+          <p>Adultes</p>
+        </article>
+
+      </div>
 
       <a href="cours.html">Les 6 cours</a>
     </section>
@@ -111,11 +151,13 @@
 
   <footer>
     <p><strong>Dévers</strong><br>Salle d’escalade associative</p>
+
     <address>
       18 rue de la Halle, 25200 Grand-Charmont<br>
       Courriel : <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a><br>
       Téléphone : <a href="tel:+33353010077">03 53 01 00 77</a>
     </address>
+
     <p>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</p>
 
     <nav aria-label="Navigation de pied de page">

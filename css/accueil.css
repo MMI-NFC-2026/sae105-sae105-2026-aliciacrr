@@ -16,6 +16,15 @@
 
 .page-accueil h1 {
     font-size: var(--taille-50);
+    letter-spacing: -0.02em;
+}
+
+.page-accueil h2 {
+    letter-spacing: -0.015em;
+}
+
+.page-accueil h3 {
+    letter-spacing: -0.01em;
 }
 
 .page-accueil main > section:first-child > p:nth-of-type(2) {
@@ -36,189 +45,105 @@
    COURS DE LA SAISON
    ========================= */
 
-.page-accueil main > section:nth-of-type(2) {
+.page-accueil .section-cours {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: var(--espace-24);
 }
 
-.page-accueil main > section:nth-of-type(2) > * {
+.page-accueil .section-cours > * {
     margin: 0;
+    min-width: 0;
 }
 
-.page-accueil main > section:nth-of-type(2) > a {
+.page-accueil .section-cours > a {
     justify-self: start;
 }
 
 /* =========================
-   PREMIÈRE SÉANCE
+   CARROUSEL
    ========================= */
 
-.page-accueil main > section:nth-of-type(3) ol {
-    list-style: none;
-    counter-reset: etapes;
-    padding: 0;
-    display: grid;
+.carrousel {
+    display: flex;
     gap: var(--espace-24);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: var(--espace-12);
+    padding-right: var(--espace-8);
+    scrollbar-width: thin;
+    scrollbar-color: var(--texte-secondaire)
+                     var(--surface-secondaire);
 }
 
-.page-accueil main > section:nth-of-type(3) li {
-    counter-increment: etapes;
-    border-bottom: var(--bordure-2) solid var(--texte-principal);
-    padding-bottom: var(--espace-24);
+.carrousel article {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    min-width: 0;
 }
 
-.page-accueil main > section:nth-of-type(3) li::before {
-    content: counter(etapes, decimal-leading-zero);
+/* Commandes du carrousel */
+
+.carrousel-commandes {
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: var(--espace-16);
+}
+
+.carrousel-commandes[hidden] {
+    display: none;
+}
+
+.carrousel-commandes button {
+    display: inline-flex;
+    align-items: center;
     justify-content: center;
-    width: 48px;
-    height: 48px;
-    background-color: var(--accent-secondaire);
+    width: 52px;
+    height: 52px;
+    padding: 0;
     border: var(--bordure-2) solid var(--texte-principal);
     border-radius: var(--rayon-999);
-    font-family: var(--police-titre);
-    font-weight: 800;
-    margin-bottom: var(--espace-12);
-}
-
-.page-accueil main > section:nth-of-type(3) li strong {
-    display: block;
-    font-size: var(--taille-21);
-    margin-bottom: var(--espace-8);
-}
-
-/* =========================
-   ADHÉSION
-   ========================= */
-
-.page-accueil main > section:last-child {
-    background-color: var(--surface-secondaire);
-    border: var(--bordure-2) solid var(--texte-principal);
-    border-radius: var(--rayon-14);
-    box-shadow: var(--ombre-carte);
-    padding: var(--espace-24);
-}
-
-/* =========================
-   VERSION ORDINATEUR
-   ========================= */
-
-@media (min-width: 900px) {
-
-    .page-accueil main > section:first-child > img {
-        aspect-ratio: 16 / 9;
-    }
-
-    .page-accueil main > section:nth-of-type(2) {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .page-accueil main > section:nth-of-type(2) > h2,
-    .page-accueil main > section:nth-of-type(2) > p,
-    .page-accueil main > section:nth-of-type(2) > a {
-        grid-column: 1 / -1;
-    }
-
-    .page-accueil main > section:nth-of-type(3) ol {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-}
-/* Ajustement des cartes */
-
-.page-accueil article {
-    min-width: 0;
-    max-width: 100%;
-}
-
-.page-accueil article img {
-    aspect-ratio: 16 / 9;
-}
-
-.page-accueil article h3 {
-    font-size: var(--taille-21);
-    padding-bottom: var(--espace-8);
-}
-
-/* Badges de niveau */
-
-.page-accueil article p:first-of-type {
-    display: table;
     background-color: var(--accent-secondaire);
-    border: var(--bordure-2) solid var(--texte-principal);
-    border-radius: var(--rayon-999);
+    color: var(--texte-principal);
+    box-shadow: var(--ombre-bouton);
+    cursor: pointer;
+    transition: transform 150ms, box-shadow 150ms;
+}
+
+.carrousel-commandes button:hover:not(:disabled) {
+    background-color: var(--accent-principal);
+    color: var(--surface-principale);
+}
+
+.carrousel-commandes button:active:not(:disabled) {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
+
+.carrousel-commandes button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.carrousel-compteur {
+    font-family: var(--police-texte);
     font-size: var(--taille-14);
     font-weight: 700;
-    padding: var(--espace-4) var(--espace-12);
-    margin: 0 var(--espace-16) var(--espace-8);
 }
 
-/* Ajustement des espacements */
-
-.page-accueil main > section:last-child {
-    margin-bottom: 0;
-}
-
-.page-accueil main > section:nth-of-type(3) li:last-child {
-    border-bottom: none;
-}
-
-/* Ajustement sur petit écran */
-
-@media (max-width: 480px) {
-
-    .page-accueil main {
-        padding-left: var(--espace-16);
-        padding-right: var(--espace-16);
-    }
-
-    .page-accueil main > section:last-child {
-        padding: var(--espace-16);
-    }
-
-    .page-accueil h2 {
-        font-size: var(--taille-28);
-    }
-}
-/* Fidélité à la maquette mobile */
-
-@media (max-width: 768px) {
-
-    .page-accueil main {
-        padding: var(--espace-32) var(--espace-24);
-    }
-
-    .page-accueil h1 {
-        font-size: var(--taille-50);
-    }
-
-    .page-accueil h2 {
-        font-size: var(--taille-38);
-    }
-
-    .page-accueil main > section:first-child > img {
-        aspect-ratio: 3 / 2;
-        margin-top: var(--espace-16);
-    }
-
-    .page-accueil main > section:first-child > a {
-        min-height: 52px;
-        min-width: 191px;
-    }
-
-    .page-accueil main > section:nth-of-type(2) > a {
-        min-height: 52px;
-        min-width: 175px;
-    }
-}
-/* Cartes des cours */
+/* =========================
+   CARTES DES COURS
+   ========================= */
 
 .page-accueil article {
     display: flex;
     flex-direction: column;
     margin: 0;
     min-width: 0;
+    max-width: 100%;
+    overflow-wrap: break-word;
 }
 
 .page-accueil article img {
@@ -241,12 +166,34 @@
     font-size: var(--taille-14);
 }
 
-.page-accueil main > section:nth-of-type(2) {
+/* Badges de niveau */
+
+.page-accueil article p:first-of-type {
+    align-self: flex-start;
+    width: fit-content;
+    background-color: var(--accent-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-999);
+    font-size: var(--taille-14);
+    font-weight: 700;
+    padding: var(--espace-4) var(--espace-12);
+    margin: 0 var(--espace-16) var(--espace-8);
+}
+
+/* =========================
+   PREMIÈRE SÉANCE
+   ========================= */
+
+.page-accueil main > section:nth-of-type(3) ol {
+    list-style: none;
+    counter-reset: etapes;
+    padding: 0;
+    display: grid;
     gap: var(--espace-24);
 }
-/* Présentation des étapes */
 
 .page-accueil main > section:nth-of-type(3) li {
+    counter-increment: etapes;
     display: grid;
     grid-template-columns: 48px minmax(0, 1fr);
     column-gap: var(--espace-16);
@@ -257,12 +204,24 @@
 }
 
 .page-accueil main > section:nth-of-type(3) li::before {
+    content: counter(etapes, decimal-leading-zero);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background-color: var(--accent-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-999);
+    font-family: var(--police-titre);
+    font-weight: 800;
     grid-column: 1;
     grid-row: 1 / 3;
     margin: 0;
 }
 
 .page-accueil main > section:nth-of-type(3) li strong {
+    display: block;
     grid-column: 2;
     font-size: var(--taille-21);
     line-height: 1.25;
@@ -273,27 +232,7 @@
     grid-column: 2;
     font-size: var(--taille-16);
 }
-/* Espacements entre les sections */
 
-.page-accueil main > section {
-    margin-bottom: var(--espace-48);
-}
-
-.page-accueil main > figure {
-    margin-bottom: var(--espace-48);
-}
-
-.page-accueil main > section:last-child {
-    margin-bottom: 0;
-}
-
-.page-accueil main > section:last-child > a {
-    min-height: 52px;
-}
-
-.page-accueil main > section:last-child h2 {
-    overflow-wrap: break-word;
-}
 /* =========================
    TÉMOIGNAGE
    ========================= */
@@ -312,6 +251,10 @@
     font-family: var(--police-titre);
     font-size: var(--taille-28);
     font-weight: 600;
+    line-height: 1.2;
+}
+
+.page-accueil blockquote p {
     line-height: 1.2;
 }
 
@@ -339,6 +282,7 @@
 .page-accueil main > section:last-child h2 {
     font-size: var(--taille-38);
     line-height: 1.1;
+    overflow-wrap: break-word;
 }
 
 .page-accueil main > section:last-child p {
@@ -346,59 +290,23 @@
     line-height: 1.55;
 }
 
-/* Adaptation mobile */
-
-@media (max-width: 768px) {
-
-    .page-accueil main > figure:has(blockquote) {
-        margin-left: calc(-1 * var(--espace-24));
-        margin-right: calc(-1 * var(--espace-24));
-    }
-
-    .page-accueil main {
-        padding-bottom: 0;
-    }
-}
-/* Derniers ajustements de l’accueil */
-
-.page-accueil h1 {
-    letter-spacing: -0.02em;
-}
-
-.page-accueil h2 {
-    letter-spacing: -0.015em;
-}
-
-.page-accueil h3 {
-    letter-spacing: -0.01em;
-}
-
 .page-accueil main > section:last-child > a {
+    min-height: 52px;
     max-width: 100%;
     white-space: normal;
 }
 
-.page-accueil article {
-    overflow-wrap: break-word;
-}
+/* =========================
+   ESPACEMENTS
+   ========================= */
 
-.page-accueil main > section:first-child {
+.page-accueil main > section {
     margin-bottom: var(--espace-48);
 }
-/* Dernières corrections visuelles */
 
-.page-accueil article p:first-of-type {
-    align-self: flex-start;
-    width: fit-content;
+.page-accueil main > section:last-child {
+    margin-bottom: 0;
 }
-
-/* Interligne du témoignage */
-
-.page-accueil blockquote p {
-    line-height: 1.2;
-}
-
-/* Prévention des débordements */
 
 .page-accueil main > * {
     min-width: 0;
@@ -406,4 +314,92 @@
 
 .page-accueil main img {
     max-width: 100%;
+}
+
+/* =========================
+   VERSION MOBILE
+   ========================= */
+
+@media (max-width: 768px) {
+
+    .page-accueil main {
+        padding: var(--espace-32) var(--espace-24) 0;
+    }
+
+    .page-accueil h1 {
+        font-size: var(--taille-50);
+    }
+
+    .page-accueil h2 {
+        font-size: var(--taille-38);
+    }
+
+    .page-accueil main > section:first-child > img {
+        aspect-ratio: 3 / 2;
+        margin-top: var(--espace-16);
+    }
+
+    .page-accueil main > section:first-child > a {
+        min-height: 52px;
+        min-width: 191px;
+    }
+
+    .page-accueil .section-cours > a {
+        min-height: 52px;
+        min-width: 175px;
+    }
+
+    .page-accueil main > figure:has(blockquote) {
+        margin-left: calc(-1 * var(--espace-24));
+        margin-right: calc(-1 * var(--espace-24));
+    }
+}
+
+/* =========================
+   VERSION TABLETTE
+   ========================= */
+
+@media (min-width: 600px) {
+
+    .carrousel article {
+        flex-basis: calc((100% - var(--espace-24)) / 2);
+    }
+}
+
+/* =========================
+   VERSION ORDINATEUR
+   ========================= */
+
+@media (min-width: 900px) {
+
+    .page-accueil main > section:first-child > img {
+        aspect-ratio: 16 / 9;
+    }
+
+    .carrousel article {
+        flex-basis: calc((100% - 2 * var(--espace-24)) / 3);
+    }
+
+    .page-accueil main > section:nth-of-type(3) ol {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* =========================
+   ACCESSIBILITÉ
+   ========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .carrousel {
+        scroll-behavior: auto;
+    }
+
+    .carrousel-commandes button {
+        transition: none;
+    }
+
+    .carrousel-commandes button:active:not(:disabled) {
+        transform: none;
+    }
 }
