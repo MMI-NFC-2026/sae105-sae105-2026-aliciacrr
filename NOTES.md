@@ -27,5 +27,16 @@ J’ai créé un fichier menu.js pour gérer l’ouverture et la fermeture du me
 
 Suite à la demande de Sarah Lopez, j’ai ajouté trois champs facultatifs au formulaire de contact : l’âge, le jour souhaité et l’expérience en escalade. J’ai également ajouté les informations sur la séance d’essai et corrigé son tarif sur le site et dans la maquette Figma.
 
+## Logos des partenaires
+
+- Vertical Shop
+- Les Prises du Jura
+- Cabinet de kinésithérapie du Parc
+- Ensemble Sport Adapté
+
+Logos générés avec ChatGPT le 10 décembre 2026 pour les partenaires fictifs du projet pédagogique Dévers.
+Images converties au format WebP.
+
 ## L’IA
-  
+
+J’ai utilisé ChatGPT pour générer les quatre logos des partenaires fictifs. Les images ont été converties en WebP puis intégrées sur la page de l’association.
