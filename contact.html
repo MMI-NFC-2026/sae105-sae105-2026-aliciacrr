@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="css/style.css">
   <script src="js/menu.js" defer></script>
 </head>
-<body>
+<body class="page-contact">
   <a href="#contenu">Aller au contenu</a>
 
   <header>
@@ -47,19 +47,22 @@
     <form method="post">
       <p>
         <label for="nom">Nom</label>
-        <input type="text" id="nom" name="nom" autocomplete="name" required>
+        <input type="text" id="nom" name="nom"
+               autocomplete="name" required>
       </p>
 
       <p>
         <label for="courriel">Courriel</label>
-        <input type="email" id="courriel" name="courriel" autocomplete="email"
+        <input type="email" id="courriel" name="courriel"
+               autocomplete="email"
                aria-describedby="aide-courriel" required>
         <small id="aide-courriel">Pour vous répondre — jamais transmis.</small>
       </p>
 
       <p>
         <label for="telephone">Téléphone (facultatif)</label>
-        <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+        <input type="tel" id="telephone" name="telephone"
+               autocomplete="tel">
       </p>
 
       <p>
@@ -72,18 +75,54 @@
         </select>
       </p>
 
+      <!-- Nouveaux champs demandés par le client -->
+
       <p>
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="6" required></textarea>
+        <label for="age">Âge de la personne qui grimpe (facultatif)</label>
+        <input type="number" id="age" name="age"
+               min="4" max="99" step="1"
+               aria-describedby="aide-age">
+        <small id="aide-age">De 4 à 99 ans.</small>
       </p>
 
       <p>
+        <label for="jour">Jour souhaité (facultatif)</label>
+        <select id="jour" name="jour">
+          <option value="">Choisir un jour</option>
+          <option value="mercredi">Mercredi</option>
+          <option value="samedi">Samedi</option>
+          <option value="dimanche">Dimanche</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="experience">A déjà grimpé (facultatif)</label>
+        <select id="experience" name="experience">
+          <option value="">Choisir une réponse</option>
+          <option value="oui">Oui</option>
+          <option value="non">Non</option>
+        </select>
+      </p>
+
+      <!-- Fin des nouveaux champs -->
+
+      <p>
+        <label for="message">Message</label>
+        <textarea id="message" name="message"
+                  rows="6" required></textarea>
+      </p>
+
+      <p class="consentement">
         <input type="checkbox" id="accord" name="accord" required>
         <label for="accord">J’accepte que mes données servent uniquement à traiter ma demande.</label>
       </p>
 
       <button type="submit" disabled>Envoyer le message</button>
     </form>
+
+    <p class="info-essai">
+      La séance d’essai dure 1 h 30, chaussons et baudrier fournis : venez en tenue de sport. Elle coûte 10 €, déduits de l’adhésion si vous vous inscrivez.
+    </p>
 
     <section>
       <h2>Nous trouver</h2>

@@ -1,0 +1,97 @@
+/* Formulaire de contact */
+
+.page-contact main {
+    max-width: 800px;
+}
+
+.page-contact main > p:first-of-type {
+    font-size: var(--taille-21);
+    line-height: 1.45;
+    color: var(--texte-secondaire);
+}
+
+.page-contact form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-20);
+}
+
+.page-contact form > p {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+}
+
+.page-contact form label {
+    font-weight: 700;
+}
+
+/* Champs de saisie */
+
+.page-contact input:not([type="checkbox"]),
+.page-contact select,
+.page-contact textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    background-color: var(--surface-principale);
+    color: var(--texte-principal);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-5);
+    padding: var(--espace-12);
+    font-family: var(--police-texte);
+    font-size: var(--taille-16);
+}
+
+.page-contact textarea {
+    min-height: 132px;
+    resize: vertical;
+}
+
+.page-contact form small {
+    color: var(--texte-secondaire);
+    font-size: var(--taille-14);
+}
+
+/* Consentement */
+
+.page-contact form .consentement {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: var(--espace-12);
+}
+
+.page-contact input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    margin: 0;
+    accent-color: var(--accent-principal);
+}
+
+.page-contact .consentement label {
+    font-weight: 400;
+}
+
+/* Bouton d'envoi */
+
+.page-contact form button {
+    align-self: flex-start;
+}
+
+/* Informations sur la séance d'essai */
+
+.page-contact .info-essai {
+    font-size: var(--taille-14);
+    line-height: 1.45;
+    color: var(--texte-secondaire);
+}
+/* Harmonisation des listes déroulantes */
+
+.page-contact select {
+    height: 48px;
+    min-height: 48px;
+    padding: 0 var(--espace-12);
+    appearance: auto;
+}

@@ -23,6 +23,8 @@ J’ai converti les 11 photographies JPEG en WebP avec Squoosh pour réduire leu
 ## Le JavaScript
 J’ai créé un fichier menu.js pour gérer l’ouverture et la fermeture du menu hamburger. Au début, je ne voyais pas le bouton car ma fenêtre était trop grande. J’ai ensuite testé le menu en réduisant la taille de mon navigateur. Le carrousel reste à réaliser.
 
+## La demande du client
 
+Suite à la demande de Sarah Lopez, j’ai ajouté trois champs facultatifs au formulaire de contact : l’âge, le jour souhaité et l’expérience en escalade. J’ai également ajouté les informations sur la séance d’essai et corrigé son tarif sur le site et dans la maquette Figma.
 
 ## L’IA
