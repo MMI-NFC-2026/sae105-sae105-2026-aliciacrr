@@ -1,0 +1,126 @@
+/* Introduction de la fiche */
+
+.page-fiche-cours main > p:first-of-type {
+    display: inline-block;
+    background-color: var(--accent-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-999);
+    padding: var(--espace-4) var(--espace-12);
+    font-size: var(--taille-14);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.page-fiche-cours h1 {
+    overflow-wrap: break-word;
+}
+
+.page-fiche-cours h1 + p {
+    font-size: var(--taille-21);
+    line-height: 1.45;
+    color: var(--texte-secondaire);
+}
+
+/* Photo principale */
+
+.page-fiche-cours main > figure {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.page-fiche-cours main > figure img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+}
+
+.page-fiche-cours figcaption {
+    margin-top: var(--espace-12);
+    font-size: var(--taille-14);
+    color: var(--texte-secondaire);
+}
+
+/* Encadré des informations pratiques */
+
+.page-fiche-cours main > section:has(dl) {
+    background-color: var(--surface-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+    padding: var(--espace-24);
+}
+
+.page-fiche-cours dl {
+    display: grid;
+    gap: var(--espace-8);
+}
+
+.page-fiche-cours dt {
+    font-weight: 700;
+}
+
+.page-fiche-cours dd {
+    margin: 0 0 var(--espace-12);
+    padding-bottom: var(--espace-12);
+    border-bottom: 1px solid var(--texte-secondaire);
+}
+
+.page-fiche-cours dd:last-child {
+    border-bottom: none;
+}
+
+/* Liste des apprentissages */
+
+.page-fiche-cours section ul {
+    padding-left: var(--espace-24);
+}
+
+.page-fiche-cours section li {
+    margin-bottom: var(--espace-12);
+}
+
+.page-fiche-cours section li::marker {
+    color: var(--accent-principal);
+}
+
+/* Images de la galerie */
+
+.page-fiche-cours section img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+}
+
+/* Autre cours */
+
+.page-fiche-cours main > section:last-child {
+    background-color: var(--surface-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+    padding: var(--espace-24);
+}
+
+.page-fiche-cours main > section:last-child h3 {
+    font-size: var(--taille-21);
+}
+
+/* Responsive */
+
+@media (min-width: 768px) {
+    .page-fiche-cours main {
+        max-width: 1000px;
+    }
+
+    .page-fiche-cours dl {
+        grid-template-columns: 1fr 2fr;
+        align-items: start;
+    }
+}
