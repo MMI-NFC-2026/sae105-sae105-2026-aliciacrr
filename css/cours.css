@@ -1,4 +1,6 @@
-/* Introduction */
+/* =========================
+   INTRODUCTION
+   ========================= */
 
 .page-cours main > p:first-of-type {
     font-size: var(--taille-21);
@@ -6,7 +8,9 @@
     color: var(--texte-secondaire);
 }
 
-/* Formulaire de filtrage */
+/* =========================
+   FORMULAIRE DE FILTRAGE
+   ========================= */
 
 .page-cours fieldset {
     display: flex;
@@ -31,27 +35,43 @@
 
 .page-cours select {
     width: 100%;
+    min-width: 0;
+    height: 48px;
     min-height: 48px;
-    padding: var(--espace-12);
+    padding: 0 var(--espace-12);
     background-color: var(--surface-principale);
     color: var(--texte-principal);
     border: var(--bordure-2) solid var(--texte-principal);
     border-radius: var(--rayon-5);
+    font-family: var(--police-texte);
+    font-size: var(--taille-16);
+    cursor: pointer;
 }
 
 .page-cours form button {
     align-self: flex-start;
+    min-height: 52px;
+    cursor: pointer;
 }
 
-/* Nombre de cours */
+.page-cours fieldset:disabled select,
+.page-cours fieldset:disabled button {
+    cursor: not-allowed;
+}
 
-.page-cours main > p:last-of-type {
+/* =========================
+   NOMBRE DE COURS
+   ========================= */
+
+#nombre-cours {
     font-size: var(--taille-14);
     font-weight: 700;
     color: var(--texte-secondaire);
 }
 
-/* Liste des cours */
+/* =========================
+   LISTE DES COURS
+   ========================= */
 
 .page-cours main > ul {
     display: grid;
@@ -66,6 +86,12 @@
     flex-direction: column;
     min-width: 0;
     margin: 0;
+}
+
+/* Masquer les cours ne correspondant pas aux filtres */
+
+.page-cours main > ul > li[hidden] {
+    display: none;
 }
 
 .page-cours main > ul > li img {
@@ -97,7 +123,9 @@
     font-size: var(--taille-14);
 }
 
-/* Adaptation tablette */
+/* =========================
+   ADAPTATION TABLETTE
+   ========================= */
 
 @media (min-width: 600px) {
     .page-cours main > ul {
@@ -105,9 +133,12 @@
     }
 }
 
-/* Adaptation ordinateur */
+/* =========================
+   ADAPTATION ORDINATEUR
+   ========================= */
 
 @media (min-width: 1000px) {
+
     .page-cours main > ul {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
@@ -126,13 +157,8 @@
         grid-column: 2;
         grid-row: 1;
     }
-}
-/* Harmonisation de la hauteur des filtres */
 
-.page-cours select {
-    height: 48px;
-    min-height: 48px;
-    padding: 0 var(--espace-12);
-    font-family: var(--police-texte);
-    font-size: var(--taille-16);
+    .page-cours fieldset button {
+        justify-self: start;
+    }
 }

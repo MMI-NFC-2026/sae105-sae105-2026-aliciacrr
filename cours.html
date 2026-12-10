@@ -6,6 +6,7 @@
   <title>Les cours — Dévers</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/menu.js" defer></script>
+  <script src="js/filtres.js" defer></script>
 </head>
 <body class="page-cours">
   <a href="#contenu">Aller au contenu</a>
@@ -42,86 +43,105 @@
     </nav>
 
     <h1>Les cours</h1>
+
     <p>Tous les cours sont encadrés par un moniteur diplômé d’État. Le prix comprend le matériel : seuls les chaussons sont à prévoir, et ils se louent sur place.</p>
 
     <p>La séance d’essai coûte 10 €, déduits de l’adhésion en cas d’inscription. Les chaussons et le baudrier sont fournis pour cette séance.</p>
 
-    <form>
+    <form id="formulaire-filtres">
       <fieldset disabled>
         <legend>Filtrer les cours</legend>
 
         <label for="public">Public</label>
         <select id="public" name="public">
-          <option>Tous</option>
-          <option>Enfants</option>
-          <option>Ados</option>
-          <option>Adultes</option>
-          <option>Familles</option>
+          <option value="tous">Tous</option>
+          <option value="enfants">Enfants</option>
+          <option value="ados">Ados</option>
+          <option value="adultes">Adultes</option>
+          <option value="familles">Familles</option>
         </select>
 
         <label for="niveau">Niveau</label>
         <select id="niveau" name="niveau">
-          <option>Tous</option>
-          <option>Découverte</option>
-          <option>Progression</option>
-          <option>Perfectionnement</option>
+          <option value="tous">Tous</option>
+          <option value="decouverte">Découverte</option>
+          <option value="progression">Progression</option>
+          <option value="perfectionnement">Perfectionnement</option>
         </select>
 
         <button type="submit">Filtrer</button>
       </fieldset>
     </form>
 
-    <p>6 cours cette saison</p>
+    <p id="nombre-cours" role="status">6 cours cette saison</p>
 
-    <ul>
-      <li>
+    <ul id="liste-cours">
+      <li data-public="enfants"
+          data-niveau="decouverte">
+
         <img src="medias/item-1-petits-grimpeurs.webp"
              alt="Une enfant grimpe sur un mur aux prises colorées.">
+
         <h2><a href="petits-grimpeurs.html">Petits grimpeurs</a></h2>
         <p>Découverte</p>
         <p>Mercredi · 14 h – 15 h 30</p>
         <p>6 à 11 ans</p>
       </li>
 
-      <li>
+      <li data-public="ados"
+          data-niveau="progression">
+
         <img src="medias/item-2-ados-en-bloc.webp"
              alt="Un grimpeur en t-shirt bleu saisit une prise sur un mur turquoise.">
+
         <h2>Ados en bloc</h2>
         <p>Progression</p>
         <p>Mercredi · 16 h – 18 h</p>
         <p>12 à 17 ans</p>
       </li>
 
-      <li>
+      <li data-public="adultes"
+          data-niveau="decouverte">
+
         <img src="medias/item-3-premiers-pas-adultes.webp"
              alt="Une grimpeuse évolue sous un mur en dévers devant des spectateurs.">
+
         <h2>Premiers pas adultes</h2>
         <p>Découverte</p>
         <p>Mardi · 19 h – 20 h 30</p>
         <p>Adultes débutants</p>
       </li>
 
-      <li>
+      <li data-public="adultes"
+          data-niveau="progression">
+
         <img src="medias/item-4-technique-et-lecture-de-bloc.webp"
              alt="Un grimpeur tend le bras vers une prise au-dessus d’un grand volume jaune.">
+
         <h2><a href="technique-lecture-bloc.html">Technique et lecture de bloc</a></h2>
         <p>Progression</p>
         <p>Jeudi · 19 h – 21 h</p>
         <p>Adultes</p>
       </li>
 
-      <li>
+      <li data-public="ados adultes"
+          data-niveau="perfectionnement">
+
         <img src="medias/item-5-entrainement-competition.webp"
              alt="Un grimpeur encordé atteint une grande prise noire.">
+
         <h2>Entraînement compétition</h2>
         <p>Perfectionnement</p>
         <p>Lundi · 18 h – 20 h</p>
         <p>Dès 14 ans, sur sélection</p>
       </li>
 
-      <li>
+      <li data-public="familles"
+          data-niveau="decouverte">
+
         <img src="medias/item-6-grimpe-en-famille.webp"
              alt="Des adultes et une enfant enfilent leurs baudriers au pied du mur.">
+
         <h2>Grimpe en famille</h2>
         <p>Découverte</p>
         <p>Samedi · 10 h – 11 h 30</p>
