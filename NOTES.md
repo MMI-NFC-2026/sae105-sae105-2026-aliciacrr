@@ -28,3 +28,4 @@ J’ai créé un fichier menu.js pour gérer l’ouverture et la fermeture du me
 Suite à la demande de Sarah Lopez, j’ai ajouté trois champs facultatifs au formulaire de contact : l’âge, le jour souhaité et l’expérience en escalade. J’ai également ajouté les informations sur la séance d’essai et corrigé son tarif sur le site et dans la maquette Figma.
 
 ## L’IA
+  
