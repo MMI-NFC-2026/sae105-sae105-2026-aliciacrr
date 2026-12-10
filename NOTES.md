@@ -115,6 +115,16 @@ J’ai intégré la vidéo et les sous-titres dans la page L’association, puis
 
 Les crédits de la vidéo sont indiqués dans CREDITS.md et dans les mentions légales.
 
+## Le plan d’accès
+
+J’ai demandé à ChatGPT de générer un plan d’accès illustratif en respectant les couleurs et le style Rétro de ma charte graphique.
+
+J’ai optimisé l’image avec Squoosh et je l’ai convertie au format WebP pour réduire son poids.
+
+J’ai intégré le plan dans la page Contact avec un texte alternatif et une légende précisant que le plan est fictif.
+
+J’ai également intégré l’image dans ma maquette Figma avec l’aide de ChatGPT.
+
 ## L’IA
 
 J’ai utilisé ChatGPT pour m’accompagner pendant les différentes étapes de réalisation du site.

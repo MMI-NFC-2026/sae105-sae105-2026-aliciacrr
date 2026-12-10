@@ -1,4 +1,6 @@
-/* Formulaire de contact */
+/* =========================
+   FORMULAIRE DE CONTACT
+   ========================= */
 
 .page-contact main {
     max-width: 800px;
@@ -96,7 +98,9 @@
     color: var(--texte-secondaire);
 }
 
-/* Nous trouver */
+/* =========================
+   NOUS TROUVER
+   ========================= */
 
 .nous-trouver {
     margin-top: var(--espace-48);
@@ -108,39 +112,34 @@
     overflow-wrap: anywhere;
 }
 
-/* Plan d'accès */
+/* =========================
+   PLAN D'ACCÈS
+   ========================= */
 
 .plan-acces {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--espace-12);
-    padding: var(--espace-24);
-    background-color: var(--surface-secondaire);
+    margin: var(--espace-24) 0;
+    min-width: 0;
+}
+
+.plan-acces img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
     border: var(--bordure-2) solid var(--texte-principal);
     border-radius: var(--rayon-14);
     box-shadow: var(--ombre-carte);
-    text-align: center;
 }
 
-.plan-acces svg {
-    color: var(--accent-principal);
-}
-
-.plan-acces h3 {
-    font-size: var(--taille-21);
-    margin: 0;
-}
-
-.plan-acces p {
-    margin: 0;
-}
-
-.plan-acces .bouton {
-    max-width: 100%;
-}
-
-.plan-acces small {
+.plan-acces figcaption {
+    margin-top: var(--espace-16);
     font-size: var(--taille-14);
+    line-height: 1.45;
     color: var(--texte-secondaire);
+}
+
+.nous-trouver > a {
+    max-width: 100%;
+    min-height: 52px;
+    white-space: normal;
 }

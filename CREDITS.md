@@ -71,3 +71,16 @@ Les images ont été optimisées avec Squoosh et converties au format WebP.
 Site réalisé par Alicia Carriero, étudiante en BUT MMI, dans le cadre de la SAÉ 105 — Produire un site web.
 
 Dévers est une association fictive créée pour ce projet pédagogique.
+
+## Plan d’accès
+
+Le plan d’accès de la page Contact a été généré avec ChatGPT le 10 décembre 2026, en respectant la charte graphique Rétro du projet Dévers.
+
+L’image a été optimisée avec Squoosh et convertie au format WebP.
+
+- Fichier : `medias/plan-acces.webp`
+- Largeur : 1200 px
+- Source : ChatGPT
+- Emplacement : page Contact
+
+Ce plan est entièrement illustratif. L’adresse, les rues et les itinéraires représentés sont fictifs et ne doivent pas être utilisés pour se déplacer.
