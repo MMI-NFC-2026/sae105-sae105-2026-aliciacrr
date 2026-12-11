@@ -12,7 +12,7 @@
 
 - **Nom** : Alicia CARRIERO
 - **Groupe** : Gr A1
-- **URL du site** : https://silver-florentine-b910eb.netlify.app/
+- **URL du site** : https://carriero.fr/
 - **URL Figma** : https://www.figma.com/design/L4EvAVIBk2dkoAZ4h4pukj
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.

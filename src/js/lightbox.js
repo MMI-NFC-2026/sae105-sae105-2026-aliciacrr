@@ -1,10 +1,6 @@
-/* =========================================
-   LIGHTBOX — TICKET CLIENT #3 — R112
-
-   Pages :
-   https://silver-florentine-b910eb.netlify.app/petits-grimpeurs.html
-   https://silver-florentine-b910eb.netlify.app/technique-lecture-bloc.html
-   ========================================= */
+// LIGHTBOX — TICKET CLIENT #3 — R112
+// https://carriero.fr/petits-grimpeurs.html
+// https://carriero.fr/technique-lecture-bloc.html
 
 const lightbox = document.querySelector(".lightbox");
 const photos = document.querySelectorAll(".lightbox-declencheur");
