@@ -1,0 +1,164 @@
+/* =========================
+   INTRODUCTION
+   ========================= */
+
+.page-cours main > p:first-of-type {
+    font-size: var(--taille-21);
+    line-height: 1.45;
+    color: var(--texte-secondaire);
+}
+
+/* =========================
+   FORMULAIRE DE FILTRAGE
+   ========================= */
+
+.page-cours fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-12);
+    min-width: 0;
+    margin: 0;
+    padding: var(--espace-16);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    background-color: var(--surface-secondaire);
+}
+
+.page-cours legend {
+    font-weight: 700;
+    padding: 0 var(--espace-8);
+}
+
+.page-cours label {
+    font-weight: 700;
+}
+
+.page-cours select {
+    width: 100%;
+    min-width: 0;
+    height: 48px;
+    min-height: 48px;
+    padding: 0 var(--espace-12);
+    background-color: var(--surface-principale);
+    color: var(--texte-principal);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-5);
+    font-family: var(--police-texte);
+    font-size: var(--taille-16);
+    cursor: pointer;
+}
+
+.page-cours form button {
+    align-self: flex-start;
+    min-height: 52px;
+    cursor: pointer;
+}
+
+.page-cours fieldset:disabled select,
+.page-cours fieldset:disabled button {
+    cursor: not-allowed;
+}
+
+/* =========================
+   NOMBRE DE COURS
+   ========================= */
+
+#nombre-cours {
+    font-size: var(--taille-14);
+    font-weight: 700;
+    color: var(--texte-secondaire);
+}
+
+/* =========================
+   LISTE DES COURS
+   ========================= */
+
+.page-cours main > ul {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espace-24);
+    list-style: none;
+    padding: 0;
+}
+
+.page-cours main > ul > li {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    margin: 0;
+}
+
+/* Masquer les cours ne correspondant pas aux filtres */
+
+.page-cours main > ul > li[hidden] {
+    display: none;
+}
+
+.page-cours main > ul > li img {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.page-cours main > ul > li h2 {
+    font-size: var(--taille-21);
+    line-height: 1.25;
+}
+
+/* Badges de niveau */
+
+.page-cours main > ul > li p:first-of-type {
+    align-self: flex-start;
+    width: fit-content;
+    background-color: var(--accent-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-999);
+    font-size: var(--taille-14);
+    font-weight: 700;
+    padding: var(--espace-4) var(--espace-12);
+    margin: 0 var(--espace-16) var(--espace-8);
+}
+
+.page-cours main > ul > li p:last-child {
+    color: var(--texte-secondaire);
+    font-size: var(--taille-14);
+}
+
+/* =========================
+   ADAPTATION TABLETTE
+   ========================= */
+
+@media (min-width: 600px) {
+    .page-cours main > ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* =========================
+   ADAPTATION ORDINATEUR
+   ========================= */
+
+@media (min-width: 1000px) {
+
+    .page-cours main > ul {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .page-cours fieldset {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .page-cours fieldset label[for="public"] {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .page-cours fieldset label[for="niveau"] {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .page-cours fieldset button {
+        justify-self: start;
+    }
+}

@@ -1,0 +1,224 @@
+/* =========================
+   LIGHTBOX — TICKET CLIENT 3
+   ========================= */
+
+/* Photos cliquables */
+
+.page-fiche-cours main .lightbox-declencheur {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    border: none;
+    border-radius: var(--rayon-14);
+    box-shadow: none;
+    cursor: zoom-in;
+    opacity: 1;
+    transform: none;
+}
+
+.page-fiche-cours main .lightbox-declencheur:disabled {
+    cursor: default;
+}
+
+.page-fiche-cours main .lightbox-declencheur img {
+    display: block;
+    width: 100%;
+}
+
+.page-fiche-cours section .lightbox-declencheur {
+    margin-top: var(--espace-16);
+}
+
+.lightbox-declencheur:focus-visible {
+    outline: 3px solid var(--accent-principal);
+    outline-offset: 6px;
+}
+
+/* Bloquer le défilement derrière la Lightbox */
+
+body.lightbox-ouverte {
+    overflow: hidden;
+}
+
+/* Fenêtre de la Lightbox */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    width: calc(100% - 32px);
+    max-width: 1000px;
+    max-height: 90vh;
+    max-height: 90dvh;
+    margin: auto;
+    padding: 0;
+    overflow: auto;
+    background-color: var(--surface-inversee);
+    color: var(--surface-principale);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+}
+
+.lightbox:not([open]) {
+    display: none;
+}
+
+.lightbox::backdrop {
+    background-color: rgba(0, 0, 0, 0.85);
+}
+
+.lightbox[open] {
+    animation: ouverture-lightbox 300ms ease-out;
+}
+
+.lightbox-contenu {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+    padding: var(--espace-16);
+}
+
+/* En-tête */
+
+.lightbox-entete {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--espace-12);
+}
+
+.lightbox-entete h2 {
+    margin: 0;
+    font-size: var(--taille-21);
+    line-height: 1.25;
+    color: var(--surface-principale);
+    overflow-wrap: anywhere;
+}
+
+/* Image agrandie */
+
+.lightbox-figure {
+    margin: 0;
+    min-width: 0;
+}
+
+.lightbox .lightbox-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 58vh;
+    max-height: 58dvh;
+    object-fit: contain;
+    border-radius: var(--rayon-5);
+}
+
+/* Légende */
+
+.lightbox .lightbox-legende {
+    margin-top: var(--espace-12);
+    font-size: var(--taille-16);
+    line-height: 1.45;
+    color: var(--surface-principale);
+    text-align: center;
+}
+
+.lightbox-legende[hidden] {
+    display: none;
+}
+
+/* Commandes */
+
+.lightbox-commandes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--espace-16);
+}
+
+.lightbox-compteur {
+    margin: 0;
+    font-size: var(--taille-16);
+    font-weight: 700;
+    color: var(--surface-principale);
+}
+
+/* Boutons précédent, suivant et fermer */
+
+.lightbox button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    background-color: var(--accent-secondaire);
+    color: var(--texte-principal);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-999);
+    box-shadow: var(--ombre-bouton);
+    cursor: pointer;
+    transition: transform 150ms ease,
+                box-shadow 150ms ease;
+}
+
+.lightbox button:hover {
+    background-color: var(--surface-principale);
+}
+
+.lightbox button:active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
+
+.lightbox button:focus-visible {
+    outline: 3px solid var(--surface-principale);
+    outline-offset: 4px;
+}
+
+/* Animation d'ouverture */
+
+@keyframes ouverture-lightbox {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Version ordinateur */
+
+@media (min-width: 768px) {
+
+    .lightbox-contenu {
+        padding: var(--espace-24);
+        gap: var(--espace-24);
+    }
+
+    .lightbox-entete h2 {
+        font-size: var(--taille-28);
+    }
+}
+
+/* Accessibilité : réduction des animations */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .lightbox[open] {
+        animation: none;
+    }
+
+    .lightbox button {
+        transition: none;
+    }
+
+    .lightbox button:active {
+        transform: none;
+    }
+}

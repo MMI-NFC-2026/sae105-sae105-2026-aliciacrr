@@ -1,0 +1,48 @@
+:root {
+    /* Couleurs */
+    --surface-principale: #FBF1DC;
+    --surface-secondaire: #F2DFB4;
+    --texte-principal: #1C1A17;
+    --texte-secondaire: #5A5245;
+    --accent-principal: #B8391F;
+    --accent-secondaire: #F1B434;
+    --surface-inversee: #183D3D;
+
+    /* Espacements */
+    --espace-0: 0;
+    --espace-1: 1px;
+    --espace-4: 4px;
+    --espace-6: 6px;
+    --espace-8: 8px;
+    --espace-12: 12px;
+    --espace-16: 16px;
+    --espace-20: 20px;
+    --espace-24: 24px;
+    --espace-32: 32px;
+    --espace-48: 48px;
+
+    /* Rayons */
+    --rayon-0: 0;
+    --rayon-5: 5px;
+    --rayon-14: 14px;
+    --rayon-999: 999px;
+
+    /* Tailles de texte */
+    --taille-14: 0.875rem;
+    --taille-16: 1rem;
+    --taille-21: 1.3125rem;
+    --taille-28: 1.75rem;
+    --taille-38: 2.375rem;
+    --taille-50: 3.125rem;
+
+    /* Bordure */
+    --bordure-2: 2px;
+
+    /* Polices */
+    --police-titre: "Rubik", sans-serif;
+    --police-texte: "Work Sans", sans-serif;
+
+    /* Ombres Rétro */
+    --ombre-bouton: 4px 4px 0 var(--texte-principal);
+    --ombre-carte: 6px 6px 0 var(--texte-principal);
+}

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L’association — Dévers</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/menu.js" defer></script>
+</head>
+<body class="page-association">
+  <a href="#contenu">Aller au contenu</a>
+
+  <header>
+    <a href="index.html">Dévers</a>
+
+    <button class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navigation"
+            aria-label="Ouvrir le menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="cours.html">Les cours</a></li>
+        <li><a href="l-association.html" aria-current="page">L’association</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <nav aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li aria-current="page">L’association</li>
+      </ol>
+    </nav>
+
+    <h1>L’association</h1>
+    <p>Dévers est une association de grimpeurs créée en 2015 : 450 adhérents, une salle de bloc ouverte sept jours sur sept, et des bénévoles qui ouvrent eux-mêmes les blocs.</p>
+
+    <!-- Vidéo de présentation -->
+
+    <figure class="video-presentation">
+      <video controls
+             preload="metadata"
+             playsinline
+             width="1280"
+             height="720"
+             aria-labelledby="titre-video">
+
+        <source src="medias/seance-de-bloc.mp4"
+                type="video/mp4">
+
+        <track kind="captions"
+               src="medias/seance-de-bloc.vtt"
+               srclang="fr"
+               label="Français"
+               default>
+
+        Votre navigateur ne permet pas de lire cette vidéo.
+        <a href="medias/seance-de-bloc.mp4">
+          Télécharger la vidéo
+        </a>
+      </video>
+
+      <figcaption id="titre-video">
+        Une séance de bloc — 1 min 10, sous-titrée.
+      </figcaption>
+    </figure>
+
+    <section>
+      <h2>Notre histoire</h2>
+
+      <p>Avant Dévers, les grimpeurs du Pays de Montbéliard faisaient une heure de route pour trouver une salle. En 2015, une bande d’amis a loué un ancien entrepôt et construit les premiers murs pendant six mois de week-ends.</p>
+
+      <p>Les murs ont grandi avec l’association : un grand dévers, une zone pour les enfants, un espace d’entraînement. Les blocs sont toujours démontés et remontés par les bénévoles, chaque mois, couleur par couleur.</p>
+    </section>
+
+    <figure>
+      <blockquote>
+        <p>« Un bloc, c’est un problème à résoudre. Et on le résout rarement seul : quelqu’un, en bas, a toujours une idée. »</p>
+      </blockquote>
+
+      <figcaption>— Antoine Mercier, ouvreur bénévole</figcaption>
+    </figure>
+
+    <section class="equipe">
+      <h2>L’équipe</h2>
+
+      <ul class="liste-equipe">
+        <li>
+          <strong>Hugo Tisserand</strong>
+          <p>Président</p>
+        </li>
+
+        <li>
+          <strong>Sarah Lopez</strong>
+          <p>Monitrice diplômée d’État</p>
+        </li>
+
+        <li>
+          <strong>Antoine Mercier</strong>
+          <p>Ouvreur bénévole</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="partenaires">
+      <h2>Nos partenaires</h2>
+
+      <ul class="liste-partenaires">
+        <li>
+          <img src="medias/logo-vertical-shop.webp"
+               alt=""
+               loading="lazy">
+          <p>Vertical Shop</p>
+        </li>
+
+        <li>
+          <img src="medias/logo-prises-du-jura.webp"
+               alt=""
+               loading="lazy">
+          <p>Les Prises du Jura</p>
+        </li>
+
+        <li>
+          <img src="medias/logo-kinesitherapie.webp"
+               alt=""
+               loading="lazy">
+          <p>Cabinet de kinésithérapie du Parc</p>
+        </li>
+
+        <li>
+          <img src="medias/logo-sport-adapte.webp"
+               alt=""
+               loading="lazy">
+          <p>Ensemble Sport Adapté</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Dévers</strong><br>Salle d’escalade associative</p>
+
+    <address>
+      18 rue de la Halle, 25200 Grand-Charmont<br>
+      Courriel : <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a><br>
+      Téléphone : <a href="tel:+33353010077">03 53 01 00 77</a>
+    </address>
+
+    <p>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</p>
+
+    <nav aria-label="Navigation de pied de page">
+      <ul>
+        <li><a href="cours.html">Les cours</a></li>
+        <li><a href="l-association.html">L’association</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+
+    <p>© 2027 Dévers — association loi 1901</p>
+  </footer>
+</body>
+</html>

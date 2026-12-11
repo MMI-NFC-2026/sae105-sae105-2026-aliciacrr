@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page introuvable — Dévers</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/menu.js" defer></script>
+  <script src="/js/recherche.js" defer></script>
+</head>
+<body class="page-erreur">
+  <a href="#contenu">Aller au contenu</a>
+
+  <header>
+    <a href="/index.html">Dévers</a>
+
+    <button class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navigation"
+            aria-label="Ouvrir le menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="/cours.html">Les cours</a></li>
+        <li><a href="/l-association.html">L’association</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="erreur-contenu">
+
+      <h1>
+        <span class="code-erreur">404</span>
+        Page introuvable
+      </h1>
+
+      <p>La page que vous cherchez est introuvable.</p>
+
+      <!-- Recherche sur le site -->
+
+      <form class="recherche-site"
+            role="search"
+            aria-label="Recherche sur le site"
+            hidden>
+
+        <label for="recherche">
+          Rechercher sur le site
+        </label>
+
+        <input type="search"
+               id="recherche"
+               name="recherche"
+               placeholder="Ex. cours, contact…"
+               autocomplete="off"
+               aria-controls="resultats-recherche">
+
+        <button type="submit">
+          Rechercher
+        </button>
+      </form>
+
+      <div class="resultats-recherche"
+           id="resultats-recherche"
+           hidden>
+
+        <p id="statut-recherche"
+           role="status"></p>
+
+        <ul id="liste-resultats"></ul>
+      </div>
+
+      <a href="/index.html">Retour à l’accueil</a>
+
+      <nav class="navigation-erreur" aria-label="Pages utiles">
+        <ul>
+          <li><a href="/cours.html">Découvrir les cours</a></li>
+          <li><a href="/l-association.html">Découvrir l’association</a></li>
+          <li><a href="/contact.html">Nous contacter</a></li>
+        </ul>
+      </nav>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Dévers</strong><br>Salle d’escalade associative</p>
+
+    <address>
+      18 rue de la Halle, 25200 Grand-Charmont<br>
+      Courriel : <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a><br>
+      Téléphone : <a href="tel:+33353010077">03 53 01 00 77</a>
+    </address>
+
+    <p>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</p>
+
+    <nav aria-label="Navigation de pied de page">
+      <ul>
+        <li><a href="/cours.html">Les cours</a></li>
+        <li><a href="/l-association.html">L’association</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+
+    <p>© 2027 Dévers — association loi 1901</p>
+  </footer>
+</body>
+</html>

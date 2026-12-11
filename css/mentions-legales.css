@@ -1,0 +1,57 @@
+/* Mentions légales */
+
+.page-mentions main {
+    max-width: 900px;
+}
+
+.page-mentions h1 {
+    overflow-wrap: break-word;
+}
+
+.page-mentions main section {
+    margin-bottom: var(--espace-32);
+    padding: var(--espace-24) 0;
+    border-bottom: var(--bordure-2) solid var(--texte-principal);
+}
+
+.page-mentions main section:last-child {
+    border-bottom: none;
+}
+
+.page-mentions main h2 {
+    font-size: var(--taille-28);
+}
+
+.page-mentions main h3 {
+    font-size: var(--taille-21);
+    margin-top: var(--espace-24);
+}
+
+.page-mentions main p {
+    line-height: 1.55;
+}
+
+.page-mentions main section ul {
+    padding-left: var(--espace-24);
+}
+
+.page-mentions main section li {
+    margin-bottom: var(--espace-12);
+    line-height: 1.55;
+}
+
+.page-mentions main section li::marker {
+    color: var(--accent-principal);
+}
+
+.page-mentions main section a {
+    color: var(--accent-principal);
+    overflow-wrap: anywhere;
+    text-underline-offset: 3px;
+}
+
+@media (min-width: 768px) {
+    .page-mentions main h2 {
+        font-size: var(--taille-38);
+    }
+}

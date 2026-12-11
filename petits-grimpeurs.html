@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Petits grimpeurs — Dévers</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/menu.js" defer></script>
+  <script src="src/js/lightbox.js" defer></script>
+</head>
+<body class="page-fiche-cours">
+  <a href="#contenu">Aller au contenu</a>
+
+  <header>
+    <a href="index.html">Dévers</a>
+
+    <button class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navigation"
+            aria-label="Ouvrir le menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="cours.html">Les cours</a></li>
+        <li><a href="l-association.html">L’association</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <nav aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="cours.html">Les cours</a></li>
+        <li aria-current="page">Petits grimpeurs</li>
+      </ol>
+    </nav>
+
+    <p>Découverte</p>
+    <h1>Petits grimpeurs</h1>
+    <p>Un cours pour découvrir l’escalade par le jeu : grimper, tomber sans peur, trouver son chemin dans un bloc. À la fin de l’année, ils vous dépasseront.</p>
+
+    <figure>
+      <button class="lightbox-declencheur"
+              type="button"
+              aria-haspopup="dialog"
+              aria-label="Agrandir la photo des petits grimpeurs"
+              disabled>
+        <img src="medias/item-1-petits-grimpeurs.webp"
+             alt="Une enfant grimpe sur un mur aux prises colorées.">
+      </button>
+
+      <figcaption>Les petits grimpeurs sur le mur des débutants.</figcaption>
+    </figure>
+
+    <section>
+      <h2>Infos pratiques</h2>
+
+      <dl>
+        <dt>Public</dt>
+        <dd>enfants de 6 à 11 ans</dd>
+
+        <dt>Niveau</dt>
+        <dd>découverte, aucune expérience demandée</dd>
+
+        <dt>Créneau</dt>
+        <dd>mercredi, 14 h – 15 h 30</dd>
+
+        <dt>Durée</dt>
+        <dd>30 séances, de septembre à juin</dd>
+
+        <dt>Tarif</dt>
+        <dd>210 € l’année, chaussons prêtés</dd>
+      </dl>
+
+      <a href="contact.html">Réserver une séance d’essai</a>
+    </section>
+
+    <section>
+      <h2>Ce qu’ils vont apprendre</h2>
+      <ul>
+        <li>Se réceptionner sur le tapis en toute sécurité</li>
+        <li>Lire un bloc avant de le grimper</li>
+        <li>Pousser sur les jambes plutôt que tirer sur les bras</li>
+        <li>Respecter les autres grimpeurs et attendre son tour</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>À apporter</h2>
+      <p>Une tenue souple, une bouteille d’eau et un goûter. Les chaussons sont prêtés toute l’année.</p>
+    </section>
+
+    <section>
+      <h2>En images</h2>
+
+      <button class="lightbox-declencheur"
+              type="button"
+              aria-haspopup="dialog"
+              aria-label="Agrandir la photo des volumes jaunes"
+              disabled>
+        <img src="medias/fiche-1-galerie-1.webp"
+             alt="De grands volumes jaunes sur un mur de bloc gris.">
+      </button>
+
+      <button class="lightbox-declencheur"
+              type="button"
+              aria-haspopup="dialog"
+              aria-label="Agrandir la photo du mur orange et rouge"
+              disabled>
+        <img src="medias/fiche-1-galerie-2.webp"
+             alt="Un grimpeur encordé sur un haut mur orange et rouge.">
+      </button>
+    </section>
+
+    <section>
+      <h2>Un autre cours ?</h2>
+
+      <img src="medias/item-4-technique-et-lecture-de-bloc.webp"
+           alt="Un grimpeur tend le bras vers une prise au-dessus d’un grand volume jaune.">
+
+      <h3><a href="technique-lecture-bloc.html">Technique et lecture de bloc</a></h3>
+      <p>Progression</p>
+      <p>Jeudi · 19 h – 21 h</p>
+      <p>Adultes</p>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+
+  <dialog class="lightbox" aria-labelledby="titre-lightbox">
+    <div class="lightbox-contenu">
+
+      <div class="lightbox-entete">
+        <h2 id="titre-lightbox">Petits grimpeurs</h2>
+
+        <button class="lightbox-fermer"
+                type="button"
+                aria-label="Fermer la galerie"
+                autofocus>
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <figure class="lightbox-figure">
+        <img class="lightbox-image"
+             src="medias/item-1-petits-grimpeurs.webp"
+             alt="Une enfant grimpe sur un mur aux prises colorées.">
+
+        <figcaption class="lightbox-legende" hidden></figcaption>
+      </figure>
+
+      <div class="lightbox-commandes">
+
+        <button class="lightbox-precedent"
+                type="button"
+                aria-label="Photo précédente">
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <path d="m12 19-7-7 7-7M19 12H5"/>
+          </svg>
+        </button>
+
+        <p class="lightbox-compteur" role="status">1 / 3</p>
+
+        <button class="lightbox-suivant"
+                type="button"
+                aria-label="Photo suivante">
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14m-7-7 7 7-7 7"/>
+          </svg>
+        </button>
+
+      </div>
+    </div>
+  </dialog>
+
+  <footer>
+    <p><strong>Dévers</strong><br>Salle d’escalade associative</p>
+
+    <address>
+      18 rue de la Halle, 25200 Grand-Charmont<br>
+      Courriel : <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a><br>
+      Téléphone : <a href="tel:+33353010077">03 53 01 00 77</a>
+    </address>
+
+    <p>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</p>
+
+    <nav aria-label="Navigation de pied de page">
+      <ul>
+        <li><a href="cours.html">Les cours</a></li>
+        <li><a href="l-association.html">L’association</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+
+    <p>© 2027 Dévers — association loi 1901</p>
+  </footer>
+</body>
+</html>

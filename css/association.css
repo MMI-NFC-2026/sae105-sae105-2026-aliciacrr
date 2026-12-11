@@ -1,0 +1,181 @@
+/* =========================
+   PRÉSENTATION
+   ========================= */
+
+.page-association main {
+    max-width: 1000px;
+}
+
+.page-association h1 {
+    font-size: var(--taille-38);
+    overflow-wrap: break-word;
+}
+
+.page-association main > p:first-of-type {
+    font-size: var(--taille-21);
+    line-height: 1.45;
+    color: var(--texte-secondaire);
+}
+
+.page-association section {
+    margin-bottom: var(--espace-48);
+}
+
+.page-association section > p {
+    line-height: 1.55;
+}
+
+/* =========================
+   VIDÉO
+   ========================= */
+
+.video-presentation {
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: var(--espace-48);
+    min-width: 0;
+}
+
+.page-association video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background-color: var(--texte-principal);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+}
+
+.page-association .video-presentation figcaption {
+    margin-top: var(--espace-16);
+    font-size: var(--taille-14);
+    font-weight: 400;
+    color: var(--texte-secondaire);
+}
+
+/* =========================
+   CITATION
+   ========================= */
+
+.page-association main figure:has(blockquote) {
+    margin-left: 0;
+    margin-right: 0;
+    background-color: var(--surface-inversee);
+    color: var(--surface-principale);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+    padding: var(--espace-24);
+}
+
+.page-association blockquote {
+    margin: 0;
+}
+
+.page-association blockquote p {
+    font-family: var(--police-titre);
+    font-size: var(--taille-28);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.page-association figcaption {
+    margin-top: var(--espace-16);
+    color: var(--accent-secondaire);
+    font-weight: 700;
+}
+
+/* =========================
+   ÉQUIPE
+   ========================= */
+
+.liste-equipe {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espace-16);
+}
+
+.liste-equipe li {
+    min-width: 0;
+    padding: var(--espace-20);
+    background-color: var(--surface-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+}
+
+.liste-equipe strong {
+    display: block;
+    font-family: var(--police-titre);
+    font-size: var(--taille-21);
+    font-weight: 600;
+}
+
+.liste-equipe p {
+    margin-top: var(--espace-8);
+    color: var(--texte-secondaire);
+}
+
+/* =========================
+   PARTENAIRES
+   ========================= */
+
+.liste-partenaires {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--espace-16);
+    list-style: none;
+    padding: 0;
+}
+
+.liste-partenaires li {
+    min-width: 0;
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--espace-12);
+    padding: var(--espace-12);
+    background-color: var(--surface-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+    text-align: center;
+}
+
+.liste-partenaires img {
+    width: 100%;
+    max-width: 140px;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.liste-partenaires p {
+    font-size: var(--taille-14);
+    font-weight: 700;
+    overflow-wrap: break-word;
+}
+
+/* =========================
+   VERSION ORDINATEUR
+   ========================= */
+
+@media (min-width: 768px) {
+
+    .page-association h1 {
+        font-size: var(--taille-50);
+    }
+
+    .liste-equipe {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .liste-partenaires {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}

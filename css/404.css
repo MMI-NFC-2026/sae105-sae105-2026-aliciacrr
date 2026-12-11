@@ -1,0 +1,187 @@
+/* =========================
+   PAGE INTROUVABLE
+   ========================= */
+
+.page-erreur main {
+    max-width: 800px;
+    padding-top: var(--espace-48);
+    padding-bottom: var(--espace-48);
+}
+
+.erreur-contenu {
+    padding: var(--espace-24);
+    background-color: var(--surface-secondaire);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-14);
+    box-shadow: var(--ombre-carte);
+    text-align: center;
+}
+
+.erreur-contenu h1 {
+    font-size: var(--taille-38);
+    line-height: 1.1;
+    overflow-wrap: break-word;
+}
+
+.code-erreur {
+    display: block;
+    font-family: var(--police-titre);
+    font-size: clamp(5rem, 18vw, 8rem);
+    font-weight: 800;
+    color: var(--accent-principal);
+    margin-bottom: var(--espace-16);
+}
+
+.erreur-contenu > p {
+    font-size: var(--taille-21);
+    color: var(--texte-secondaire);
+}
+
+.erreur-contenu > a {
+    margin-top: var(--espace-24);
+    max-width: 100%;
+    white-space: normal;
+}
+
+/* =========================
+   FORMULAIRE DE RECHERCHE
+   ========================= */
+
+.recherche-site {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-12);
+    margin-top: var(--espace-32);
+    text-align: left;
+}
+
+.recherche-site[hidden],
+.resultats-recherche[hidden] {
+    display: none;
+}
+
+.recherche-site label {
+    font-size: var(--taille-16);
+    font-weight: 700;
+}
+
+.recherche-site input {
+    width: 100%;
+    min-width: 0;
+    min-height: 52px;
+    padding: var(--espace-12);
+    background-color: var(--surface-principale);
+    color: var(--texte-principal);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-5);
+    font-family: var(--police-texte);
+    font-size: var(--taille-16);
+}
+
+.recherche-site input::placeholder {
+    color: var(--texte-secondaire);
+    opacity: 1;
+}
+
+.recherche-site button {
+    min-height: 52px;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* =========================
+   RÉSULTATS DE RECHERCHE
+   ========================= */
+
+.resultats-recherche {
+    margin-top: var(--espace-24);
+    text-align: left;
+}
+
+.resultats-recherche > p {
+    font-size: var(--taille-14);
+    font-weight: 700;
+    color: var(--texte-secondaire);
+    margin-bottom: var(--espace-12);
+}
+
+.resultats-recherche ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-12);
+    padding: 0;
+    list-style: none;
+}
+
+.resultats-recherche a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--espace-12);
+    min-height: 52px;
+    padding: var(--espace-12);
+    background-color: var(--surface-principale);
+    color: var(--texte-principal);
+    border: var(--bordure-2) solid var(--texte-principal);
+    border-radius: var(--rayon-5);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.resultats-recherche a::after {
+    content: "→";
+    flex-shrink: 0;
+}
+
+.resultats-recherche a:hover {
+    background-color: var(--accent-secondaire);
+}
+
+/* =========================
+   LIENS UTILES
+   ========================= */
+
+.navigation-erreur {
+    margin-top: var(--espace-24);
+}
+
+.navigation-erreur ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+    padding: 0;
+    list-style: none;
+}
+
+.navigation-erreur a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    font-weight: 600;
+}
+
+/* =========================
+   VERSION ORDINATEUR
+   ========================= */
+
+@media (min-width: 768px) {
+
+    .erreur-contenu {
+        padding: var(--espace-48);
+    }
+
+    .recherche-site {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: end;
+    }
+
+    .recherche-site label {
+        grid-column: 1 / -1;
+    }
+
+    .recherche-site button {
+        width: auto;
+    }
+}
