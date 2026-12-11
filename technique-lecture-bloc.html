@@ -6,6 +6,7 @@
   <title>Technique et lecture de bloc — Dévers</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/menu.js" defer></script>
+  <script src="src/js/lightbox.js" defer></script>
 </head>
 <body class="page-fiche-cours">
   <a href="#contenu">Aller au contenu</a>
@@ -47,8 +48,15 @@
     <p>Vous grimpez depuis quelques mois et vous plafonnez ? Ce cours travaille ce qui fait la différence : les pieds, l’équilibre, et la lecture du passage avant d’y aller.</p>
 
     <figure>
-      <img src="medias/item-4-technique-et-lecture-de-bloc.webp"
-           alt="Un grimpeur tend le bras vers une prise au-dessus d’un grand volume jaune.">
+      <button class="lightbox-declencheur"
+              type="button"
+              aria-haspopup="dialog"
+              aria-label="Agrandir la photo du cours de technique"
+              disabled>
+        <img src="medias/item-4-technique-et-lecture-de-bloc.webp"
+             alt="Un grimpeur tend le bras vers une prise au-dessus d’un grand volume jaune.">
+      </button>
+
       <figcaption>Lecture d’un bloc avant l’essai, sous le grand dévers.</figcaption>
     </figure>
 
@@ -93,11 +101,23 @@
     <section>
       <h2>En images</h2>
 
-      <img src="medias/fiche-2-galerie-1.webp"
-           alt="Des personnes se tiennent au pied de plusieurs murs de bloc.">
+      <button class="lightbox-declencheur"
+              type="button"
+              aria-haspopup="dialog"
+              aria-label="Agrandir la photo des murs de bloc"
+              disabled>
+        <img src="medias/fiche-2-galerie-1.webp"
+             alt="Des personnes se tiennent au pied de plusieurs murs de bloc.">
+      </button>
 
-      <img src="medias/fiche-2-galerie-2.webp"
-           alt="Un grimpeur utilise des prises vertes pour progresser sur le mur.">
+      <button class="lightbox-declencheur"
+              type="button"
+              aria-haspopup="dialog"
+              aria-label="Agrandir la photo du grimpeur sur les prises vertes"
+              disabled>
+        <img src="medias/fiche-2-galerie-2.webp"
+             alt="Un grimpeur utilise des prises vertes pour progresser sur le mur.">
+      </button>
     </section>
 
     <section>
@@ -112,6 +132,65 @@
       <p>6 à 11 ans</p>
     </section>
   </main>
+
+  <!-- Lightbox -->
+
+  <dialog class="lightbox" aria-labelledby="titre-lightbox">
+    <div class="lightbox-contenu">
+
+      <div class="lightbox-entete">
+        <h2 id="titre-lightbox">Technique et lecture de bloc</h2>
+
+        <button class="lightbox-fermer"
+                type="button"
+                aria-label="Fermer la galerie"
+                autofocus>
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <figure class="lightbox-figure">
+        <img class="lightbox-image"
+             src="medias/item-4-technique-et-lecture-de-bloc.webp"
+             alt="Un grimpeur tend le bras vers une prise au-dessus d’un grand volume jaune.">
+
+        <figcaption class="lightbox-legende" hidden></figcaption>
+      </figure>
+
+      <div class="lightbox-commandes">
+
+        <button class="lightbox-precedent"
+                type="button"
+                aria-label="Photo précédente">
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <path d="m12 19-7-7 7-7M19 12H5"/>
+          </svg>
+        </button>
+
+        <p class="lightbox-compteur" role="status">1 / 3</p>
+
+        <button class="lightbox-suivant"
+                type="button"
+                aria-label="Photo suivante">
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14m-7-7 7 7-7 7"/>
+          </svg>
+        </button>
+
+      </div>
+    </div>
+  </dialog>
 
   <footer>
     <p><strong>Dévers</strong><br>Salle d’escalade associative</p>

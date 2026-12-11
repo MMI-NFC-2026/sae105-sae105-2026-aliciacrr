@@ -12,6 +12,10 @@ J’ai également ajouté les nouveaux champs du formulaire demandés par le cli
 
 J’ai rencontré des difficultés pour importer les logos dans les cartes Figma. Avec l’aide de ChatGPT, j’ai réussi à les placer dans les bons rectangles en conservant leurs proportions.
 
+J’ai complété la page Les cours avec les six cartes.
+
+J’ai ajouté les deux états ouverts de la Lightbox dans la maquette.
+
 ## Le HTML
 
 J’ai créé les huit pages du site à partir des contenus fournis dans le kit. J’ai ajouté les images, les textes alternatifs et les liens pour pouvoir naviguer entre les pages.
@@ -21,6 +25,8 @@ J’ai utilisé des balises adaptées aux différents contenus : header, main, n
 J’ai intégré une vidéo sur la page L’association avec les balises video, source et track pour les sous-titres.
 
 J’ai également ajouté les crédits des photographies, des logos et de la vidéo dans les mentions légales.
+
+J’ai utilisé la balise dialog pour afficher les photos agrandies.
 
 ## Le CSS
 
@@ -33,6 +39,10 @@ J’ai utilisé Flexbox et CSS Grid pour organiser les cartes, les formulaires e
 J’ai créé un fichier CSS commun pour les deux fiches de cours afin d’éviter de répéter les mêmes règles.
 
 J’ai utilisé des media queries pour adapter le site aux différentes tailles d’écran.
+
+J’ai créé un fichier lightbox.css pour la mise en forme des photos agrandies.
+
+J’ai utilisé ::backdrop pour assombrir le fond de la page.
 
 ## Le défi de ma charte
 
@@ -54,6 +64,10 @@ Le carrousel dispose de boutons précédent et suivant, d’un compteur et d’u
 
 La vidéo possède des commandes de lecture et des sous-titres français. Elle ne se lance pas automatiquement.
 
+La Lightbox peut être utilisée au clavier et fermée avec la touche Échap.
+
+Le focus revient sur la photo sélectionnée après la fermeture de la Lightbox.
+
 Il me reste à vérifier les contrastes, les dimensions des éléments interactifs et la navigation complète au clavier.
 
 ## Le poids des pages
@@ -67,6 +81,10 @@ J’ai également réduit la taille des quatre logos des partenaires et utilisé
 La vidéo a été compressée en 720p au format MP4 pour obtenir un fichier d’environ 15,2 Mo.
 
 J’ai utilisé preload="metadata" pour éviter de demander le chargement complet de la vidéo dès l’ouverture de la page.
+
+J’ai également optimisé le plan d’accès au format WebP.
+
+J’ai réutilisé les images existantes pour la Lightbox afin d’éviter d’ajouter de nouveaux fichiers.
 
 Il me reste à mesurer le poids final des pages.
 
@@ -82,6 +100,16 @@ Les boutons précédent et suivant permettent de faire défiler les cartes. Le c
 
 Le code prend en compte la taille de l’écran, la navigation au clavier et la préférence de réduction des animations.
 
+J’ai créé un fichier recherche.js pour permettre de rechercher une page depuis la page 404.
+
+J’ai créé un fichier filtres.js pour filtrer les cours selon le public et le niveau.
+
+J’ai créé un fichier src/js/lightbox.js pour agrandir les photos des deux fiches de cours.
+
+Les boutons permettent de passer d’une photo à une autre et de fermer la Lightbox.
+
+Au début, j’avais placé le dossier src au mauvais endroit. J’ai corrigé son emplacement.
+
 ## La demande du client
 
 Suite à la demande de Sarah Lopez, j’ai ajouté trois champs facultatifs au formulaire de contact : l’âge, le jour souhaité et l’expérience en escalade.
@@ -89,6 +117,14 @@ Suite à la demande de Sarah Lopez, j’ai ajouté trois champs facultatifs au f
 J’ai également ajouté les informations sur la séance d’essai et corrigé son tarif sur le site et dans la maquette Figma.
 
 La séance d’essai coûte désormais 10 €, déduits de l’adhésion en cas d’inscription.
+
+Suite à la demande d’Antoine Mercier, j’ai ajouté une Lightbox sur les fiches Petits grimpeurs et Technique et lecture de bloc.
+
+Les trois photos de chaque cours peuvent être agrandies.
+
+La légende apparaît sous la photo lorsqu’elle existe.
+
+J’ai également reporté cette interaction dans la maquette Figma.
 
 ## Logos des partenaires
 
@@ -125,6 +161,16 @@ J’ai intégré le plan dans la page Contact avec un texte alternatif et une l�
 
 J’ai également intégré l’image dans ma maquette Figma avec l’aide de ChatGPT.
 
+## La mise en ligne
+
+J’ai publié mon site sur Netlify.
+
+J’ai ajouté l’adresse du site dans le README.md.
+
+Lors des premiers tests, le plan d’accès ne s’affichait pas et les filtres des cours étaient désactivés.
+
+J’ai identifié les problèmes et travaillé sur leur correction.
+
 ## L’IA
 
 J’ai utilisé ChatGPT pour m’accompagner pendant les différentes étapes de réalisation du site.
@@ -134,4 +180,4 @@ L’IA m’a notamment aidée à :
 - Comprendre les erreurs d’affichage rencontrées.
 - Générer les quatre logos des partenaires fictifs.
 - Réaliser le montage, la compression et les sous-titres de la vidéo.
-
+- Mettre au propre mon note.md

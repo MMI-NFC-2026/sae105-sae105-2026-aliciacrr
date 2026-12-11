@@ -6,6 +6,7 @@
   <title>Petits grimpeurs — Dévers</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/menu.js" defer></script>
+  <script src="src/js/lightbox.js" defer></script>
 </head>
 <body class="page-fiche-cours">
   <a href="#contenu">Aller au contenu</a>
@@ -47,8 +48,15 @@
     <p>Un cours pour découvrir l’escalade par le jeu : grimper, tomber sans peur, trouver son chemin dans un bloc. À la fin de l’année, ils vous dépasseront.</p>
 
     <figure>
-      <img src="medias/item-1-petits-grimpeurs.webp"
-           alt="Une enfant grimpe sur un mur aux prises colorées.">
+      <button class="lightbox-declencheur"
+              type="button"
+              aria-haspopup="dialog"
+              aria-label="Agrandir la photo des petits grimpeurs"
+              disabled>
+        <img src="medias/item-1-petits-grimpeurs.webp"
+             alt="Une enfant grimpe sur un mur aux prises colorées.">
+      </button>
+
       <figcaption>Les petits grimpeurs sur le mur des débutants.</figcaption>
     </figure>
 
@@ -93,11 +101,23 @@
     <section>
       <h2>En images</h2>
 
-      <img src="medias/fiche-1-galerie-1.webp"
-           alt="De grands volumes jaunes sur un mur de bloc gris.">
+      <button class="lightbox-declencheur"
+              type="button"
+              aria-haspopup="dialog"
+              aria-label="Agrandir la photo des volumes jaunes"
+              disabled>
+        <img src="medias/fiche-1-galerie-1.webp"
+             alt="De grands volumes jaunes sur un mur de bloc gris.">
+      </button>
 
-      <img src="medias/fiche-1-galerie-2.webp"
-           alt="Un grimpeur encordé sur un haut mur orange et rouge.">
+      <button class="lightbox-declencheur"
+              type="button"
+              aria-haspopup="dialog"
+              aria-label="Agrandir la photo du mur orange et rouge"
+              disabled>
+        <img src="medias/fiche-1-galerie-2.webp"
+             alt="Un grimpeur encordé sur un haut mur orange et rouge.">
+      </button>
     </section>
 
     <section>
@@ -112,6 +132,65 @@
       <p>Adultes</p>
     </section>
   </main>
+
+  <!-- Lightbox -->
+
+  <dialog class="lightbox" aria-labelledby="titre-lightbox">
+    <div class="lightbox-contenu">
+
+      <div class="lightbox-entete">
+        <h2 id="titre-lightbox">Petits grimpeurs</h2>
+
+        <button class="lightbox-fermer"
+                type="button"
+                aria-label="Fermer la galerie"
+                autofocus>
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <figure class="lightbox-figure">
+        <img class="lightbox-image"
+             src="medias/item-1-petits-grimpeurs.webp"
+             alt="Une enfant grimpe sur un mur aux prises colorées.">
+
+        <figcaption class="lightbox-legende" hidden></figcaption>
+      </figure>
+
+      <div class="lightbox-commandes">
+
+        <button class="lightbox-precedent"
+                type="button"
+                aria-label="Photo précédente">
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <path d="m12 19-7-7 7-7M19 12H5"/>
+          </svg>
+        </button>
+
+        <p class="lightbox-compteur" role="status">1 / 3</p>
+
+        <button class="lightbox-suivant"
+                type="button"
+                aria-label="Photo suivante">
+          <svg width="24" height="24" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14m-7-7 7 7-7 7"/>
+          </svg>
+        </button>
+
+      </div>
+    </div>
+  </dialog>
 
   <footer>
     <p><strong>Dévers</strong><br>Salle d’escalade associative</p>
